@@ -11,7 +11,7 @@
 body{font-family:'Crimson Pro',Georgia,serif;font-size:10pt;line-height:1.65;color:var(--ink);background:#3a3530;}
 .print-tip{position:fixed;top:0;left:0;right:0;z-index:999;background:var(--ink);color:var(--parch);font-family:'Crimson Pro',Georgia,serif;font-size:12px;padding:10px 16px;text-align:center;border-bottom:2px solid var(--gold);}
 .print-tip strong{color:var(--gold);}
-@media print{.print-tip{display:none!important;}body{background:white;}}
+@media print{.print-tip{display:none!important;}body{background:white;}.page,.page:first-of-type{margin:0;box-shadow:none;}}
 .page{width:5.5in;min-height:8.5in;background:white;margin:60px auto 0;box-shadow:0 4px 24px rgba(0,0,0,0.4);overflow:hidden;page-break-after:always;}
 .page:first-of-type{margin-top:80px;}
 .cover,.back-cover{background:var(--ink);}
@@ -23,6 +23,7 @@ h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-he
 .sec-head{margin:0 -0.5in;padding:14pt 0.5in 12pt;background:var(--burnt);color:white;margin-bottom:18pt;}
 .sec-head .lbl{color:rgba(255,255,255,0.7);}
 .sec-head h2{font-size:18pt;color:white;}
+.sec-head h2 em{color:var(--gold-lt);}
 h2{font-size:16pt;color:var(--ink);margin-bottom:6pt;}
 h2 em{font-style:italic;color:var(--burnt);}
 h3{font-size:12pt;color:var(--ink);margin-bottom:5pt;margin-top:12pt;}
