@@ -1683,3 +1683,78 @@ footer .footer-links a:hover { color: var(--gold); }
   transition: border-color 0.2s, color 0.2s;
 }
 .print-btn:hover { border-color: var(--burnt); color: var(--burnt); }
+
+/* ── LIVE DISPLAY MODE (Color / Minimal / B&W) ──────────────────────
+   A visible toggle (added to the nav by components.js) switches
+   html[data-theme] between "color" (default, no attribute), "minimal"
+   (plain white/black, but links, buttons and emphasis keep the brand
+   orange so the site doesn't go totally flat) and "bw" (everything
+   black & white, including links). The choice is saved per-browser
+   in localStorage and re-applied instantly on every later page via
+   a tiny inline script in each page's <head>, so there's no flash of
+   the wrong theme on load. */
+
+html[data-theme="bw"] *, html[data-theme="bw"] *::before, html[data-theme="bw"] *::after {
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #000 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+html[data-theme="bw"] img, html[data-theme="bw"] video { filter: grayscale(100%) contrast(1.05); }
+html[data-theme="bw"] a { text-decoration: underline; }
+
+html[data-theme="minimal"] *, html[data-theme="minimal"] *::before, html[data-theme="minimal"] *::after {
+  background: #fff !important;
+  color: var(--ink) !important;
+  border-color: var(--parch-dk) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+html[data-theme="minimal"] img, html[data-theme="minimal"] video { filter: grayscale(55%) contrast(1.05); }
+html[data-theme="minimal"] a,
+html[data-theme="minimal"] em,
+html[data-theme="minimal"] .section-label,
+html[data-theme="minimal"] .next-gathering-date,
+html[data-theme="minimal"] .flyer-card-badge,
+html[data-theme="minimal"] .flyer-card-facts strong,
+html[data-theme="minimal"] .lbl { color: var(--burnt) !important; }
+html[data-theme="minimal"] .btn-primary,
+html[data-theme="minimal"] .flyer-card-badge { background: var(--burnt) !important; color: #fff !important; }
+
+/* The toggle itself always stays in full color so it's never lost in its own effect */
+html[data-theme="bw"] .theme-toggle, html[data-theme="bw"] .theme-toggle *,
+html[data-theme="minimal"] .theme-toggle, html[data-theme="minimal"] .theme-toggle * {
+  background: revert !important; color: revert !important; border-color: revert !important; box-shadow: revert !important;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 20px;
+  padding: 3px;
+  border-radius: 20px;
+  background: rgba(245,236,215,0.08);
+  border: 1px solid rgba(245,236,215,0.2);
+}
+.theme-toggle button {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: var(--parch);
+  font-size: 0.8rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.55;
+  transition: opacity 0.2s, background 0.2s;
+}
+.theme-toggle button:hover { opacity: 1; }
+.theme-toggle button.active { opacity: 1; background: var(--burnt); }
+@media (max-width: 768px) {
+  .theme-toggle { margin: 16px 0 0; }
+}

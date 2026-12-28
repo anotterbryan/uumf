@@ -90,10 +90,38 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 });
 
+// ── DISPLAY MODE (Color / Minimal / B&W) ──
+// Applied as early as possible via an inline script in each page's <head>
+// (see UUMF_APPLY_THEME below) to avoid a flash of the wrong theme; this
+// just wires up the toggle buttons once the nav partial has loaded.
+function uumfSetTheme(mode) {
+  if (mode === 'color') {
+    document.documentElement.removeAttribute('data-theme');
+  } else {
+    document.documentElement.setAttribute('data-theme', mode);
+  }
+  try { localStorage.setItem('uumf-theme', mode); } catch (e) {}
+}
+
+function initThemeToggle() {
+  const group = document.getElementById('themeToggle');
+  if (!group) return;
+  const current = document.documentElement.getAttribute('data-theme') || 'color';
+  const buttons = group.querySelectorAll('[data-theme-btn]');
+  buttons.forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.themeBtn === current);
+    btn.addEventListener('click', () => {
+      uumfSetTheme(btn.dataset.themeBtn);
+      buttons.forEach(b => b.classList.toggle('active', b === btn));
+    });
+  });
+}
+
 // ── NAV TOGGLE + ACTIVE LINK ──
 function initNav() {
   const toggle = document.getElementById('navToggle');
   const links  = document.getElementById('navLinks');
+  initThemeToggle();
   if (!toggle || !links) return;
 
   toggle.addEventListener('click', () => links.classList.toggle('open'));
