@@ -1135,6 +1135,119 @@ table.recip td textarea:focus { border-bottom-color: var(--burnt); }
   margin-top: 4px;
 }
 
+/* Tonight's the night — a warmer glow when the gathering is today */
+.next-gathering.is-today {
+  border-left-color: var(--gold);
+  background: linear-gradient(135deg, var(--ink) 0%, #2a1a0a 100%);
+  box-shadow: 0 0 40px rgba(196,149,42,0.15);
+}
+
+.next-gathering.is-today .next-gathering-date {
+  color: var(--gold);
+}
+
+.next-gathering.is-today .next-gathering-date::after {
+  content: '●';
+  display: inline-block;
+  margin-left: 12px;
+  font-size: 0.9rem;
+  color: var(--burnt-lt);
+  animation: uumfPulse 1.8s ease-in-out infinite;
+}
+
+@keyframes uumfPulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+
+/* ── FLYER CARD ──
+   Reusable "this is the official flyer" callout — used for the Spring
+   Renewal registration and ready for any other flyer (Yule Log, Banquet,
+   Fall Renewal) once artwork/details are supplied. Drop a new one in by
+   copying a .flyer-card block and swapping the content. */
+.flyer-card {
+  position: relative;
+  background: var(--parch);
+  border: 2px solid var(--gold);
+  border-radius: 2px;
+  padding: 40px 44px;
+  box-shadow: 0 12px 36px rgba(26,15,5,0.08);
+}
+
+.flyer-card-badge {
+  display: inline-block;
+  background: var(--burnt);
+  color: white;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  padding: 6px 16px;
+  margin-bottom: 16px;
+}
+
+.flyer-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+
+.flyer-card-subtitle {
+  font-size: 1.05rem;
+  font-style: italic;
+  color: var(--burnt);
+  margin: 6px 0 0;
+}
+
+.flyer-card-facts {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 32px;
+  margin-top: 28px;
+}
+
+.flyer-card-facts > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.flyer-card-facts strong {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.15em;
+  color: var(--gold);
+}
+
+.flyer-card-facts span {
+  font-size: 0.95rem;
+  color: var(--ink-lt);
+  line-height: 1.5;
+}
+
+/* Flyer image variant — for when artwork (a scanned/designed flyer) is
+   supplied rather than built from text facts. Use an <img> inside a
+   .flyer-card-image wrapper above the text content. */
+.flyer-card-image {
+  margin: -40px -44px 28px;
+  overflow: hidden;
+  max-height: 320px;
+}
+
+.flyer-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 640px) {
+  .flyer-card { padding: 28px 24px; }
+  .flyer-card-facts { grid-template-columns: 1fr; }
+  .flyer-card-image { margin: -28px -24px 24px; }
+}
 
 /* ── FAQ ── */
 .faq-list {

@@ -66,12 +66,18 @@
 <section style="background:var(--smoke); padding:60px 24px;">
   <div class="container">
     <!-- ============================================================
-         EDIT: NEXT GATHERING — update the date and note each month
+         EDIT: NEXT GATHERING — this now fills itself in automatically
+         (see assets/js/components.js → nextGathering()). It finds the
+         next Fourth Monday, flags it "Tonight" if that's today, and
+         swaps in a special occasion's name/detail (Banquet, Yule Log,
+         a Renewal weekend) when one applies. To add a new special date,
+         edit the UUMF_SPECIAL_OCCASIONS list at the top of components.js
+         — nothing here needs to change.
          ============================================================ -->
     <div class="next-gathering reveal">
       <div>
         <div class="next-gathering-label">Next Gathering</div>
-        <div class="next-gathering-date">Monday, March 23</div>
+        <div class="next-gathering-date">—</div>
         <div class="next-gathering-detail">Potluck 6pm · Discussion 7–9pm · Hillcrest Campus, Common Room</div>
       </div>
       <a href="gatherings.html" class="btn-secondary" style="flex-shrink:0;">Full Calendar →</a>
