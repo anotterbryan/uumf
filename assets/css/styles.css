@@ -1243,10 +1243,20 @@ table.recip td textarea:focus { border-bottom-color: var(--burnt); }
   display: block;
 }
 
+/* Side-by-side image + facts layout, as used on the Yule Log flyer */
+.flyer-card-split {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
 @media (max-width: 640px) {
   .flyer-card { padding: 28px 24px; }
   .flyer-card-facts { grid-template-columns: 1fr; }
   .flyer-card-image { margin: -28px -24px 24px; }
+  .flyer-card-split { grid-template-columns: 1fr; }
+  .flyer-card-split a { max-width: 260px; margin: 0 auto; }
 }
 
 /* ── FAQ ── */
