@@ -1750,6 +1750,20 @@ html[data-theme="minimal"] .theme-toggle, html[data-theme="minimal"] .theme-togg
   background: revert !important; color: revert !important; border-color: revert !important; box-shadow: revert !important;
 }
 
+/* Homepage highlight-card photo captions: keep the dark gradient + white
+   text so captions stay legible over a photo in every display mode. */
+html[data-theme="bw"] .highlight-card-caption, html[data-theme="minimal"] .highlight-card-caption {
+  background: linear-gradient(0deg, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.55) 55%, transparent 100%) !important;
+}
+html[data-theme="minimal"] .highlight-card-label { color: #e8b84b !important; background: transparent !important; }
+html[data-theme="bw"] .highlight-card-label { color: #e5e5e5 !important; background: transparent !important; }
+html[data-theme="bw"] .highlight-card-title, html[data-theme="minimal"] .highlight-card-title {
+  color: #fff !important; background: transparent !important;
+}
+html[data-theme="bw"] .highlight-card, html[data-theme="minimal"] .highlight-card {
+  box-shadow: 0 14px 34px rgba(0,0,0,0.3) !important;
+}
+
 .theme-toggle {
   display: inline-flex;
   align-items: center;
@@ -1795,4 +1809,59 @@ html[data-theme="minimal"] .theme-toggle, html[data-theme="minimal"] .theme-togg
 }
 @media (max-width: 420px) {
   .theme-toggle { margin-right: 6px; }
+}
+
+/* ── HOMEPAGE HIGHLIGHT CARDS (flyers / event photos) ── */
+.highlight-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  gap: 24px;
+  align-items: stretch;
+}
+.highlight-card {
+  position: relative;
+  display: block;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(26,15,5,0.16);
+  min-height: 260px;
+  text-decoration: none;
+  transition: transform 0.35s cubic-bezier(0.22,1,0.36,1), box-shadow 0.35s;
+}
+.highlight-card:hover { transform: translateY(-6px); box-shadow: 0 20px 44px rgba(26,15,5,0.24); }
+.highlight-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22,1,0.36,1);
+}
+.highlight-card:hover img { transform: scale(1.05); }
+.highlight-card-caption {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 20px 22px 18px;
+  background: linear-gradient(0deg, rgba(26,15,5,0.92) 0%, rgba(26,15,5,0.55) 55%, transparent 100%);
+  color: var(--parch);
+}
+.highlight-card-label {
+  display: block;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-lt);
+  margin-bottom: 4px;
+}
+.highlight-card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1.2;
+}
+@media (max-width: 768px) {
+  .highlight-grid { grid-template-columns: 1fr; }
+  .highlight-card { min-height: 220px; }
 }
