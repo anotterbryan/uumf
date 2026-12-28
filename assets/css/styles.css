@@ -1624,3 +1624,62 @@ footer .footer-links a:hover { color: var(--gold); }
   .composer-actions { flex-direction: column; align-items: stretch; }
   .comment-form { flex-direction: column; }
 }
+
+/* ── PRINT (black & white, ink-saving) ──────────────────────────────
+   Flip the whole site to plain black-on-white when printed, and swap
+   out any big color photo (like the Yule Log flyer image) for the
+   text facts beside it, so a printed handout doesn't burn a full page
+   of color ink. The .print-btn link (see .flyer-card) triggers this
+   same view on screen via window.print(). */
+.no-print { display: none !important; }
+
+@media print {
+  * { background: #fff !important; color: #000 !important; box-shadow: none !important; text-shadow: none !important; }
+  a { color: #000 !important; text-decoration: underline; }
+
+  nav, .sub-nav, footer, .hero-bg, .hero-ring, .hero-flame,
+  .nav-toggle, .no-print, .reveal { opacity: 1 !important; transform: none !important; }
+
+  nav, .sub-nav, footer, .nav-toggle { display: none !important; }
+
+  .flyer-card-image, .flyer-card-split > a { display: none !important; }
+  .flyer-card-split { grid-template-columns: 1fr !important; }
+
+  .flyer-card, .meeting-card, .date-card, .value-item, .portal-tile {
+    border: 1px solid #000 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
+
+  .page-hero, .hero, #banquet, section[style*="background:var(--ink)"] {
+    padding-top: 24px !important;
+    padding-bottom: 24px !important;
+  }
+
+  .section-title em, .hero-title em, .flyer-card-subtitle, .flyer-card-badge {
+    color: #000 !important;
+    background: none !important;
+    border: 1px solid #000 !important;
+  }
+
+  body { font-size: 13pt; line-height: 1.5; }
+}
+
+/* On-screen "print B&W copy" link — small, unobtrusive, sits beside a flyer's facts */
+.print-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 20px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-lt);
+  border: 1px solid var(--parch-dk);
+  background: transparent;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: border-color 0.2s, color 0.2s;
+}
+.print-btn:hover { border-color: var(--burnt); color: var(--burnt); }

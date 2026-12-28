@@ -41,6 +41,7 @@
   <div class="sub-nav-inner">
     <a href="#spring">Spring Renewal (San Diego)</a>
     <a href="#fall">Fall Renewal (Southern California)</a>
+    <a href="#archive">Past Renewals</a>
     <a href="#what-to-expect">What to Expect</a>
     <a href="#contact">Contact</a>
   </div>
@@ -62,12 +63,15 @@
     </div>
 
     <!-- ============================================================
-         EDIT: SPRING RENEWAL FLYER CARD — pulled from the official
-         registration page (firstuusandiego.org/uumf-renewal-registration).
-         Update the theme/dates/link each year when a new flyer goes up.
+         EDIT: SPRING RENEWAL FLYER CARD
+         This one has already happened (April 2026) — it's shown here
+         as the most recent Spring Renewal until 2027 dates are set.
+         When new dates are announced: swap the badge back to
+         "20XX Registration Open", update the facts below, and point
+         the button at that year's registration page.
          ============================================================ -->
     <div class="flyer-card reveal" style="margin-top:48px;">
-      <div class="flyer-card-badge">2026 Registration Open</div>
+      <div class="flyer-card-badge">Most Recent · April 2026</div>
       <h3 class="flyer-card-title">Strength for the Journey</h3>
       <p class="flyer-card-subtitle">Supporting Each Other in Changing Times</p>
       <div class="flyer-card-facts">
@@ -78,9 +82,9 @@
       </div>
       <p style="margin-top:20px; font-size:0.95rem; color:var(--ink-lt); line-height:1.7;">Part of our work during the Renewal is done in small Kinship Groups, facilitated by experienced members of the fellowship. In the beauty of the mountains and the safety of brotherhood, we hang out, drum, sing, chant, laugh, and tell our stories.</p>
       <div style="margin-top:24px; display:flex; gap:16px; flex-wrap:wrap; align-items:center;">
-        <a href="https://www.firstuusandiego.org/uumf-renewal-registration.html" target="_blank" class="btn-primary">Register for Spring Renewal →</a>
-        <span style="font-size:0.9rem; color:var(--ink-lt);">Questions? Contact Mike Dorfi at <a href="tel:6198871748" style="color:var(--burnt);">619-887-1748</a></span>
+        <span style="font-size:0.95rem; color:var(--ink-lt);">2027 Spring Renewal dates will be announced at a Fourth Monday. Questions? Contact Mike Dorfi at <a href="tel:6198871748" style="color:var(--burnt);">619-887-1748</a></span>
       </div>
+      <button class="print-btn no-print" onclick="window.print()">🖨 Print B&amp;W copy</button>
     </div>
 
     <div class="about-grid reveal" style="margin-top:60px; gap:60px;">
@@ -166,6 +170,44 @@
         </div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ARCHIVE — past Renewal flyers and photos, for a record of
+     the fellowship's history. To add a new year: drop the flyer
+     PDF in assets/archive/renewals/ and copy a .archive-card block.
+     Photos go in assets/archive/photos/.
+     ============================================================ -->
+<section id="archive" style="background:var(--parch);">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">📚 Keeping the Record</span>
+      <h2 class="section-title">Past <em>Renewals</em></h2>
+      <div class="gold-rule"></div>
+      <p class="section-body">A look back — flyers and photos from Renewals gone by.</p>
+    </div>
+
+    <div class="reveal" style="margin-top:48px; display:grid; grid-template-columns:repeat(2,1fr); gap:24px;">
+      <div style="background:white; border-left:4px solid var(--burnt); padding:24px 28px;">
+        <strong style="font-family:'Playfair Display',serif; font-size:1.2rem; display:block; margin-bottom:6px;">Spring Renewal 2026</strong>
+        <p style="color:var(--ink-lt); font-size:0.95rem; margin-bottom:16px;">"Strength for the Journey" · April 17–19, 2026 · Camp de Benneville Pines</p>
+        <a href="assets/archive/renewals/Spring_2026_Renewal_Flyer.pdf" target="_blank" class="btn-secondary">View Flyer (PDF) →</a>
+      </div>
+      <div style="background:white; border-left:4px solid var(--burnt); padding:24px 28px;">
+        <strong style="font-family:'Playfair Display',serif; font-size:1.2rem; display:block; margin-bottom:6px;">Fall Renewal 2025</strong>
+        <p style="color:var(--ink-lt); font-size:0.95rem; margin-bottom:16px;">"The Seasons of Our Lives" · November 14–16, 2025 · Camp Stevens, Julian</p>
+        <a href="assets/archive/renewals/Fall_2025_Renewal_Flyer.pdf" target="_blank" class="btn-secondary">View Flyer (PDF) →</a>
+      </div>
+    </div>
+
+    <div class="reveal" style="margin-top:40px; display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px;">
+      <a href="assets/archive/photos/fall2025-group-shot.jpg" target="_blank"><img src="assets/archive/photos/fall2025-group-shot.jpg" alt="Fall 2025 Renewal group photo at Camp Stevens" style="width:100%; height:160px; object-fit:cover; border-radius:4px;"></a>
+      <a href="assets/archive/photos/fall2025-dining-1.jpg" target="_blank"><img src="assets/archive/photos/fall2025-dining-1.jpg" alt="Fall 2025 Renewal — gathered in the dining room" style="width:100%; height:160px; object-fit:cover; border-radius:4px;"></a>
+      <a href="assets/archive/photos/fall2025-kinship-group.jpg" target="_blank"><img src="assets/archive/photos/fall2025-kinship-group.jpg" alt="Fall 2025 Renewal — a Kinship Group" style="width:100%; height:160px; object-fit:cover; border-radius:4px;"></a>
+      <a href="assets/archive/photos/fall2025-altar-circle.jpg" target="_blank"><img src="assets/archive/photos/fall2025-altar-circle.jpg" alt="Fall 2025 Renewal — Saturday night altar circle" style="width:100%; height:160px; object-fit:cover; border-radius:4px;"></a>
+    </div>
+    <p class="no-print" style="margin-top:24px; font-size:0.9rem; color:var(--ink-lt); font-style:italic;">More photos and flyers from past years coming soon — we're planning a shared Google Drive so anyone in the fellowship can add to this record.</p>
   </div>
 </section>
 
