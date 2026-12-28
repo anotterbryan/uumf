@@ -291,7 +291,7 @@
     <p style="color:var(--gold);font-size:0.8rem;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:4px;">Transcending Mystery and Wonder</p>
     <p style="color:rgba(245,236,215,0.5);font-style:italic;font-size:0.95rem;margin-bottom:0;">The Celebration of Life</p>
   `;
-  poems.forEach((p, i) => {
+  poems.filter(p => p.active !== false).forEach((p, i) => {
     if (i === 1) poemsGrid.appendChild(subhead);
     const wrap = document.createElement('div');
     wrap.className = 'reveal';

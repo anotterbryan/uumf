@@ -124,6 +124,7 @@ This is the marvel of life, rising to see and to know;
 Out of your heart, cry wonder: sing that we live.`
   },
   {
+    active: false,
     title: "429 · Come into this Place",
     author: "William F. Schulz",
     context: "Singing the Living Tradition, Reading 429 — OCR'd from UUMF Binder 2, p.01; needs proofreading",
@@ -141,6 +142,7 @@ William F. Schultz
 ae`
   },
   {
+    active: false,
     title: "Commitment",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.03; needs proofreading",
@@ -167,6 +169,7 @@ The Scottish Himalayan Expedition- 1951
 v`
   },
   {
+    active: false,
     title: "Connection",
     author: "Malidoma Some",
     context: "OCR'd from UUMF Binder 2, p.04; needs proofreading",
@@ -183,6 +186,7 @@ a and to our spiritual wisdom,
 act with authentic effectiveness.`
   },
   {
+    active: false,
     title: "Dark Waters",
     author: "Beowolf",
     context: "OCR'd from UUMF Binder 2, p.05; needs proofreading",
@@ -205,6 +209,7 @@ refuses to save it’s own life in that water.
 It isn’t far, nor is ita pleasant spot.`
   },
   {
+    active: false,
     title: "Deep Peace of the Running Wave",
     author: "Adapted from Gaelic Runes",
     context: "OCR'd from UUMF Binder 2, p.06; needs proofreading",
@@ -216,6 +221,7 @@ Deep peace of the infinite peac to you.
 Adapted from Gaelic Runes`
   },
   {
+    active: false,
     title: "Depends on Me",
     author: "Paul Schwalm",
     context: "OCR'd from UUMF Binder 2, p.07; needs proofreading",
@@ -238,6 +244,7 @@ This depends on me.
 \\bP`
   },
   {
+    active: false,
     title: "Empathy",
     author: "Len Pellettieri",
     context: "OCR'd from UUMF Binder 2, p.09; needs proofreading",
@@ -261,6 +268,7 @@ But listen deep to what you think I’m feeling
 And that will bring us laughter or a tear.`
   },
   {
+    active: false,
     title: "Every Breath Taken In",
     author: "Robert Bly",
     context: "OCR'd from UUMF Binder 2, p.10; needs proofreading",
@@ -272,6 +280,7 @@ where the spirit horses drink.
 Robert Bly`
   },
   {
+    active: false,
     title: "Even after all this tin",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.11; needs proofreading",
@@ -288,6 +297,7 @@ Hafiz
 oe et`
   },
   {
+    active: false,
     title: "7 Fictetiitese wrote (and he should know!)",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.12; needs proofreading",
@@ -303,6 +313,7 @@ dance." I
 — wae`
   },
   {
+    active: false,
     title: "David Whyte",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.13; needs proofreading",
@@ -332,6 +343,7 @@ All the birds and creatures of the world are unutterably themselves.
 Everything is waiting for you.`
   },
   {
+    active: false,
     title: "\\ pa fe aN ee",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.14; needs proofreading",
@@ -347,6 +359,7 @@ notin our eyes, :
 Gn the flaming links we are`
   },
   {
+    active: false,
     title: "The Earth Where We Stand",
     author: "UU Men's Fellowship",
     context: "Working Together to Build Community — OCR'd from UUMF Binder 2, p.15; needs proofreading",
@@ -382,6 +395,7 @@ ne In this community we seek to build a masculinity that is open, §&
 Sx as we discover this path together. eS`
   },
   {
+    active: false,
     title: "Enough Words?",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.16; needs proofreading",
@@ -408,6 +422,7 @@ When from that tree, feathers and wings sprout
 on you, be quieter than a dove.`
   },
   {
+    active: false,
     title: "Eyes are Rou d",
     author: "S",
     context: "OCR'd from UUMF Binder 2, p.17; needs proofreading",
@@ -422,6 +437,7 @@ in two
 your face`
   },
   {
+    active: false,
     title: "FACING FEAR",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.18; needs proofreading",
@@ -458,6 +474,7 @@ defeat fear.
 Pema Chodron, When Things Fall Apart , p34-5`
   },
   {
+    active: false,
     title: ". Faith V",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.19; needs proofreading",
@@ -483,6 +500,7 @@ The Faith I seeked but could not see,
 Was always right here inside of me. 7 C I`
   },
   {
+    active: false,
     title: "\"Aman must goon aquest",
     author: "ZZ",
     context: "OCR'd from UUMF Binder 2, p.21; needs proofreading",
@@ -498,6 +516,7 @@ I to rekindle his ardor for the earth. —_ I
 2 ne. Sean en, Fire the Belly Or Being nibh } ¥`
   },
   {
+    active: false,
     title: "Feeling Fucked Up",
     author: "Etheridge Knight",
     context: "OCR'd from UUMF Binder 2, p.22; needs proofreading",
@@ -528,6 +547,7 @@ So my soul can sing
 sh`
   },
   {
+    active: false,
     title: "For a Falling Brot",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.23; needs proofreading",
@@ -556,6 +576,7 @@ Love me for my heart
 As I have loved yours.`
   },
   {
+    active: false,
     title: "« yoo For All who see God",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.24; needs proofreading",
@@ -570,6 +591,7 @@ a step by step.
 “ . Robert Mary Doss`
   },
   {
+    active: false,
     title: "For Our World",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.25; needs proofreading",
@@ -633,6 +655,7 @@ No chance for peace.
 Mattie J.T. Stepanek, September 12, 2001 7 ft`
   },
   {
+    active: false,
     title: "Faicunsne 4 ee",
     author: "VAL IIELS",
     context: "OCR'd from UUMF Binder 2, p.26; needs proofreading",
@@ -647,6 +670,7 @@ and shared beliefs.
 Shared by Alan Nicol`
   },
   {
+    active: false,
     title: "Friendship",
     author: "\"New Hen-Deeper Hunger",
     context: "OCR'd from UUMF Binder 2, p.27; needs proofreading",
@@ -660,6 +684,7 @@ brother to brother, as peers
 in supportive, open places. -`
   },
   {
+    active: false,
     title: "® Friendship.",
     author: "New Menpecoeclidagees",
     context: "OCR'd from UUMF Binder 2, p.28; needs proofreading",
@@ -673,6 +698,7 @@ brother to brother, as peers
 in supportive, open places. I`
   },
   {
+    active: false,
     title: "TO THE FOUR DIRECTIONS",
     author: "Joan Goodwin",
     context: "OCR'd from UUMF Binder 2, p.29; needs proofreading",
@@ -706,6 +732,7 @@ as we celebrate the spiraling journey of our lives.
 a 3 - Draft of March 22, 1994`
   },
   {
+    active: false,
     title: "7 Gamble Poem 1",
     author: "Oak Dog",
     context: "OCR'd from UUMF Binder 2, p.30; needs proofreading",
@@ -741,6 +768,7 @@ All words are lies... what a gamble
 a`
   },
   {
+    active: false,
     title: "Respecting Ethnic And. Cuttural Heritage = sien Prot",
     author: "",
     context: "OCR'd from UUMF Binder 2, p.31; needs proofreading",
@@ -781,6 +809,7 @@ Todd H. Fast, Sr.
 & REACH Center e 180 Nickerson St., Suite 212, Seattle, WA 98109 e (206) 284-8584 = . Cy`
   },
   {
+    active: false,
     title: "God in the Burrito",
     author: "Joe Camp",
     context: "OCR'd from UUMF Binder 3, p.02; needs proofreading",
@@ -837,6 +866,7 @@ and was eaten
 with much licking of fingers.`
   },
   {
+    active: false,
     title: "Responsive exercise",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.04; needs proofreading",
@@ -853,6 +883,7 @@ All voices...... HAIL THE GOER
 ahr`
   },
   {
+    active: false,
     title: "HAIL THE GO)",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.05; needs proofreading",
@@ -866,6 +897,7 @@ GONE BEYOND BEYOND,
 HAIL THE GOER !!`
   },
   {
+    active: false,
     title: "- Raymond Carver.",
     author: "Ic",
     context: "OCR'd from UUMF Binder 3, p.06; needs proofreading",
@@ -889,6 +921,7 @@ p expected. Pure gravy. And don't forget it." N Lye”
 a`
   },
   {
+    active: false,
     title: "Grandmother/father Bea",
     author: "Joe Camp",
     context: "OCR'd from UUMF Binder 3, p.07; needs proofreading",
@@ -916,6 +949,7 @@ Let us tug at your skirt/powerful arms this season:
 The boys need your attention today.`
   },
   {
+    active: false,
     title: "Grandfather,",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.08; needs proofreading",
@@ -941,6 +975,7 @@ From The Ojibway Indians of North America
 (#518 church hymnal)`
   },
   {
+    active: false,
     title: "The Grief Has Gone",
     author: "Steve McCord",
     context: "OCR'd from UUMF Binder 3, p.09; needs proofreading",
@@ -970,6 +1005,7 @@ See its enormity
 We keep growing in deformity`
   },
   {
+    active: false,
     title: "Ever notice that when a family member dies",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.10; needs proofreading",
@@ -996,6 +1032,7 @@ Steveiam1988@gmail.com
 y`
   },
   {
+    active: false,
     title: "2 Healing Come",
     author: "Malidoma Some",
     context: "OCR'd from UUMF Binder 3, p.11; needs proofreading",
@@ -1009,6 +1046,7 @@ reconnects ..re-connects with
 that world of spirit.`
   },
   {
+    active: false,
     title: ". HEART TO HEART COMMITN",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.12; needs proofreading",
@@ -1028,6 +1066,7 @@ and results for myself and others having a Heart to Heart
 with me.`
   },
   {
+    active: false,
     title: "Please Hear What I’m Not s",
     author: "Charles C. Finn",
     context: "OCR'd from UUMF Binder 3, p.13; needs proofreading",
@@ -1066,6 +1105,7 @@ playing them. I want to be genuine and spontaneous and me but you've got to
 -help me. You've got to hold out your hand even when that’s the last thing I`
   },
   {
+    active: false,
     title: "seem to want. Only you can wipe away from my eyes the blank",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.14; needs proofreading",
@@ -1101,6 +1141,7 @@ enjoy more of Charlie’s poems, visit www.poetrybycharles¢finn.com
 <a — gov”`
   },
   {
+    active: false,
     title: "Has Anyone Seen the Boy",
     author: "Rumi",
     context: "Portrait of the Boy Eutyches, Egyptian, A.D. 100-150 — OCR'd from UUMF Binder 3, p.15; needs proofreading",
@@ -1125,6 +1166,7 @@ I would gladly spend years getting word
 of him, even third- or fourth-hand.`
   },
   {
+    active: false,
     title: "ACADEMIC JOURNAL arnciel AYIMOS",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.16; needs proofreading",
@@ -1189,6 +1231,7 @@ studies of boyhood and the lives of boys have begun to appear regularly, yet the
 has aroused has been only 7 cautiously admitted and gingerly handled i critics and the public. ...`
   },
   {
+    active: false,
     title: "Offer Honey to the Mus",
     author: "Rumi (adapted)",
     context: "OCR'd from UUMF Binder 3, p.17; needs proofreading",
@@ -1205,6 +1248,7 @@ So their music becomes pillars of light and gives
 Purpose to our lives.`
   },
   {
+    active: false,
     title: "How rare it is, how lovely,",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.18; needs proofreading",
@@ -1214,6 +1258,7 @@ Psalm #133
 ait`
   },
   {
+    active: false,
     title: "HOPE HURTS",
     author: "Joe Camp",
     context: "OCR'd from UUMF Binder 3, p.20; needs proofreading",
@@ -1231,6 +1276,7 @@ That’s what hope is like.
 Hope hurts like that`
   },
   {
+    active: false,
     title: "THE HOUSE OF BELONGIN",
     author: "David Whyte",
     context: "OCR'd from UUMF Binder 3, p.21; needs proofreading",
@@ -1263,6 +1309,7 @@ There is no house like the house of belonging.
 v`
   },
   {
+    active: false,
     title: "If We Do Not Honor Our Past",
     author: "Hundertwasser",
     context: "OCR'd from UUMF Binder 3, p.22; needs proofreading",
@@ -1272,6 +1319,7 @@ If we destroy our roots,
 we cannot grow.`
   },
   {
+    active: false,
     title: "If You Can Not Smell",
     author: "Rumi",
     context: "OCR'd from UUMF Binder 3, p.23; needs proofreading",
@@ -1284,6 +1332,7 @@ Do not enter into the stream of Truth.
 i do not come our way.`
   },
   {
+    active: false,
     title: "If You’re Strugglin",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.24; needs proofreading",
@@ -1295,6 +1344,7 @@ struggle...
 They are not your people`
   },
   {
+    active: false,
     title: "Love Myself the Way | Ar",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.25; needs proofreading",
@@ -1330,6 +1380,7 @@ And I love myself--- just the way I am !
 I love myself--- just the way I am !`
   },
   {
+    active: false,
     title: "It Is a Blessing",
     author: "",
     context: "call and response — OCR'd from UUMF Binder 3, p.26; needs proofreading",
@@ -1346,6 +1397,7 @@ It is a blessing to be here now,,..together
 It is a blessing to be here now.,... together`
   },
   {
+    active: false,
     title: "It ls Better to Speak w",
     author: ": Andre Lorde",
     context: "OCR'd from UUMF Binder 3, p.27; needs proofreading",
@@ -1378,6 +1430,7 @@ we are still afraid.
 So it is better to speak.`
   },
   {
+    active: false,
     title: "Intentionalit",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.29; needs proofreading",
@@ -1388,6 +1441,7 @@ live with courage and
 intentionalit`
   },
   {
+    active: false,
     title: "In Our Time of Grief.",
     author: "",
     context: "OCR'd from UUMF Binder 3, p.30; needs proofreading",
@@ -1403,6 +1457,7 @@ I quest for truth, meaning ,
 I and community.`
   },
   {
+    active: false,
     title: "498 · In the Quietness of This Place",
     author: "Singing the Living Tradition, Reading 498",
     context: "OCR'd from UUMF Binder 3, p.31; needs proofreading",
@@ -1420,6 +1475,7 @@ BEFORE ME THE MOMENTS OF MY
 HIGH RESOLVE. I`
   },
   {
+    active: false,
     title: "“In the universe,.. in all",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.02; needs proofreading",
@@ -1431,6 +1487,7 @@ _ Carl Sagen
 a wt 94 e`
   },
   {
+    active: false,
     title: "In Times of Sudden Danger",
     author: "Rumi",
     context: "OCR'd from UUMF Binder 4, p.03; needs proofreading",
@@ -1455,6 +1512,7 @@ toward, it's That which gives.
 gqv`
   },
   {
+    active: false,
     title: "I Was Not... I Am",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.04; needs proofreading",
@@ -1466,6 +1524,7 @@ Let me find..
 The authentic Me.`
   },
   {
+    active: false,
     title: "I Will Shout!",
     author: "Joe Camp",
     context: "OCR'd from UUMF Binder 4, p.05; needs proofreading",
@@ -1497,6 +1556,7 @@ I will shout for the nameless inmate,
 > Jailed for obeying the call of his passion, #`
   },
   {
+    active: false,
     title: ">) Beaten, and traded like a joint",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.06; needs proofreading",
@@ -1525,6 +1585,7 @@ God ringing in my voice, I swear,
 I will shout!`
   },
   {
+    active: false,
     title: "The Journey of Love",
     author: "Mohammed loral",
     context: "OCR'd from UUMF Binder 4, p.07; needs proofreading",
@@ -1548,6 +1609,7 @@ My heart and my eyes are all
 devoted to the vision.`
   },
   {
+    active: false,
     title: "Lule",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.08; needs proofreading",
@@ -1578,6 +1640,7 @@ determined to do the only thing you c uld do...
 determined to save the only life you ¢ uld save.`
   },
   {
+    active: false,
     title: "A Jumprope Song",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.09; needs proofreading",
@@ -1606,6 +1669,7 @@ angry drunken crazy mean
 (c) 1990 Joe Camp`
   },
   {
+    active: false,
     title: "OC Kaddish",
     author: "David Ignatow",
     context: "OCR'd from UUMF Binder 4, p.10; needs proofreading",
@@ -1633,6 +1697,7 @@ and I am safe and always have been.
 Na`
   },
   {
+    active: false,
     title: "rT) Keeping friends",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.11; needs proofreading",
@@ -1658,6 +1723,7 @@ to them, they will remain for ever by your
 side.”`
   },
   {
+    active: false,
     title: "Knowing That We Do",
     author: "Marybell Cleary",
     context: "OCR'd from UUMF Binder 4, p.12; needs proofreading",
@@ -1682,6 +1748,7 @@ our encouraging words.
 pe ad pa * . _ - _— ” ee seria gis aia ah ge ais ca ae pia an`
   },
   {
+    active: false,
     title: "yeas The Larger Circle",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.13; needs proofreading",
@@ -1703,6 +1770,7 @@ Wendell Berry
 git`
   },
   {
+    active: false,
     title: "Let Us Walk Quietl",
     author: "Curran Jeffery",
     context: "OCR'd from UUMF Binder 4, p.14; needs proofreading",
@@ -1722,6 +1790,7 @@ But that river flows each spring
 And I hear my father laugh`
   },
   {
+    active: false,
     title: "Life should not be a journey tot...",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.15; needs proofreading",
@@ -1732,6 +1801,7 @@ used up, totally worn out, and
 prociaiming.... WOW, WHAT A RIDE !!!!`
   },
   {
+    active: false,
     title: "Life shrinks or expands according w",
     author: "As tr",
     context: "OCR'd from UUMF Binder 4, p.16; needs proofreading",
@@ -1739,6 +1809,7 @@ prociaiming.... WOW, WHAT A RIDE !!!!`
 Anais nin`
   },
   {
+    active: false,
     title: "LITANY OF RESTORATI",
     author: "Marjorie Bowens-Wheatley",
     context: "OCR'd from UUMF Binder 4, p.17; needs proofreading",
@@ -1764,6 +1835,7 @@ IN THIS SPIRIT, WE BUILD COMMUNITY AND
 MOVE TOWARD RESTORATION`
   },
   {
+    active: false,
     title: ".. Longing",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.18; needs proofreading",
@@ -1778,6 +1850,7 @@ behind
 a thin smile.`
   },
   {
+    active: false,
     title: "To Listen Deeply",
     author: "",
     context: "Listen - Sincere — OCR'd from UUMF Binder 4, p.19; needs proofreading",
@@ -1797,6 +1870,7 @@ brotuc storespheerts 4
 wel as tof OWI: .`
   },
   {
+    active: false,
     title: "» Ritual",
     author: "Ken Burns",
     context: "OCR'd from UUMF Binder 4, p.20; needs proofreading",
@@ -1812,6 +1886,7 @@ presence of forces larger
 than those of the moment.`
   },
   {
+    active: false,
     title: "Listen to Me",
     author: "Jocelyn Soriano",
     context: "OCR'd from UUMF Binder 4, p.21; needs proofreading",
@@ -1830,6 +1905,7 @@ all of our communications with each other
 Si`
   },
   {
+    active: false,
     title: "LONG WAY TO GO",
     author: "David P. Sturtevant",
     context: "OCR'd from UUMF Binder 4, p.22; needs proofreading",
@@ -1860,6 +1936,7 @@ Took a long time to get here
 Got a long way to go`
   },
   {
+    active: false,
     title: "Got a hundred thousand questions",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.23; needs proofreading",
@@ -1885,6 +1962,7 @@ And he’s right here beside men
 If I only look around)`
   },
   {
+    active: false,
     title: "Lords Prayer",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.24; needs proofreading",
@@ -1909,6 +1987,7 @@ power and fulfillment, as all is gathered, as all is
 gathered and made whole again.`
   },
   {
+    active: false,
     title: "(essy David Wagoner.",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.25; needs proofreading",
@@ -1929,6 +2008,7 @@ anes Ser ig UNS 94D
 Bo Whe Pom CO ON aa`
   },
   {
+    active: false,
     title: "Love After Love",
     author: "Derek Wolcott",
     context: "OCR'd from UUMF Binder 4, p.26; needs proofreading",
@@ -1956,6 +2036,7 @@ peel your own image from the mirror.
 Sit. Feast on your life.`
   },
   {
+    active: false,
     title: "Love is what we are b",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.27; needs proofreading",
@@ -1969,6 +2050,7 @@ coe
 pai`
   },
   {
+    active: false,
     title: "The Lowest Trees",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.28; needs proofreading",
@@ -1996,6 +2078,7 @@ True hearts have eyes and ears no tongues to speak:
 They hear, and see, and sigh, and then the break.`
   },
   {
+    active: false,
     title: "496 TO Live in This World",
     author: "Mary Oliver",
     context: "OCR'd from UUMF Binder 4, p.29; needs proofreading",
@@ -2015,6 +2098,7 @@ And, when the time comes to let it go,
 ~ to let it go.`
   },
   {
+    active: false,
     title: "(READ SLOWLY)",
     author: "LOVERS AND FRIENDS",
     context: "OCR'd from UUMF Binder 4, p.30; needs proofreading",
@@ -2053,6 +2137,7 @@ CHANGE ME.
 a\\ fr`
   },
   {
+    active: false,
     title: "A Man Lost By A River",
     author: "",
     context: "OCR'd from UUMF Binder 4, p.31; needs proofreading",
@@ -2078,6 +2163,7 @@ for having strayed: from the path of h s routine,
 fornogoodreason.`
   },
   {
+    active: false,
     title: ">’ Man to Man",
     author: "William Ayot",
     context: "OCR'd from UUMF Binder 5, p.02; needs proofreading",
@@ -2101,6 +2187,7 @@ because you’re a man and nobody trusts a man,.. ever!
 (drunkard, dulllard, braggard), German= hard, hardy,bold`
   },
   {
+    active: false,
     title: "The Man Who Needed No One",
     author: "Michael Blumenthal",
     context: "OCR'd from UUMF Binder 5, p.03; needs proofreading",
@@ -2135,6 +2222,7 @@ Michael Blumenthal
 eee 328`
   },
   {
+    active: false,
     title: "May | be no one’s enemy and may",
     author: "Euserius",
     context: "OCR'd from UUMF Binder 5, p.04; needs proofreading",
@@ -2156,6 +2244,7 @@ May I know good people and follow
 in their footsteps.`
   },
   {
+    active: false,
     title: "May the Light Around Us...",
     author: "Kathleen McTigue",
     context: "OCR'd from UUMF Binder 5, p.05; needs proofreading",
@@ -2175,6 +2264,7 @@ the weaving of light and shadow
 dance in which we move.`
   },
   {
+    active: false,
     title: "May We Remember Those Who Have Walked Before Us",
     author: "Paul Schwalm",
     context: "OCR'd from UUMF Binder 5, p.06; needs proofreading",
@@ -2184,6 +2274,7 @@ that we may find our own
 path and not get lost.`
   },
   {
+    active: false,
     title: "The Message",
     author: "",
     context: "OCR'd from UUMF Binder 5, p.07; needs proofreading",
@@ -2204,6 +2295,7 @@ THE ETERNAL LIFE STREAM FLOWS ON FROM GENERATION TO
 a GENERATION.`
   },
   {
+    active: false,
     title: "The Morning Afte!",
     author: "Joe Camp",
     context: "OCR'd from UUMF Binder 5, p.08; needs proofreading",
@@ -2222,6 +2314,7 @@ The mute remnants warn us
 Do NOT forget” :`
   },
   {
+    active: false,
     title: "The Most Difficult",
     author: "Danish Proverb I",
     context: "OCR'd from UUMF Binder 5, p.09; needs proofreading",
@@ -2229,6 +2322,7 @@ Do NOT forget” :`
 the threshold. I`
   },
   {
+    active: false,
     title: "A Mist of Histories",
     author: "",
     context: "OCR'd from UUMF Binder 5, p.10; needs proofreading",
@@ -2255,6 +2349,7 @@ and we cannot stop ourselve
 from the joy of it`
   },
   {
+    active: false,
     title: "To My Brothers of the South",
     author: "Mel Cole",
     context: "From a letter dated March 12, 1998, accompanying the gift of a ceremonial chalice — OCR'd from UUMF Binder 5, p.11; needs proofreading",
@@ -2291,6 +2386,7 @@ Together, and with strength
 J af`
   },
   {
+    active: false,
     title: "My Pipes",
     author: "",
     context: "OCR'd from UUMF Binder 5, p.12; needs proofreading",
@@ -2305,6 +2401,7 @@ My pipes are worth more th t $75.
 My pipes are holy.`
   },
   {
+    active: false,
     title: "From A. Powell Davies",
     author: "",
     context: "OCR'd from UUMF Binder 5, p.13; needs proofreading",
@@ -2342,6 +2439,7 @@ gift is love.
 ase`
   },
   {
+    active: false,
     title: "Offer Honey to the Musicians",
     author: "Rumi",
     context: "OCR'd from UUMF Binder 5, p.14; needs proofreading",
@@ -2357,6 +2455,7 @@ Grace them with Your strength
 So their music becomes the pillar of Your glory.`
   },
   {
+    active: false,
     title: "tote",
     author: "Zo fr",
     context: "OCR'd from UUMF Binder 5, p.15; needs proofreading",
@@ -2377,6 +2476,7 @@ Now practice heart-work...
 Rilke`
   },
   {
+    active: false,
     title: "The Old Interior Ange!",
     author: "David Whyte",
     context: "OCR'd from UUMF Binder 5, p.16; needs proofreading",
@@ -2390,6 +2490,7 @@ Namaste” you Say,
 And follow`
   },
   {
+    active: false,
     title: "as",
     author: "One Candle Lights Hundre",
     context: "OCR'd from UUMF Binder 5, p.17; needs proofreading",
@@ -2406,6 +2507,7 @@ wZ &
 wf ey`
   },
   {
+    active: false,
     title: "a One Too Many Morning",
     author: "Bob Dylan",
     context: "OCR'd from UUMF Binder 5, p.18; needs proofreading",
@@ -2435,6 +2537,7 @@ We're both just too many mornings
 - An' a thousand miles behind.`
   },
   {
+    active: false,
     title: "by Steve McCord",
     author: "",
     context: "OCR'd from UUMF Binder 5, p.19; needs proofreading",
@@ -2467,6 +2570,7 @@ With the truth
 Leaves welts.`
   },
   {
+    active: false,
     title: "Otherwise",
     author: "Jane Kenyo",
     context: "OCR'd from UUMF Binder 5, p.20; needs proofreading",
@@ -2491,6 +2595,7 @@ But one day, I know....
 it will be otherwise`
   },
   {
+    active: false,
     title: "Our assignment is to offer a space",
     author: "",
     context: "OCR'd from UUMF Binder 5, p.21; needs proofreading",
@@ -2501,6 +2606,7 @@ attention and care, to the voices speaking
 in their own center. I`
   },
   {
+    active: false,
     title: "concnnbgh QUOTE",
     author: "",
     context: "OCR'd from UUMF Binder 5, p.22; needs proofreading",
@@ -2513,6 +2619,7 @@ TO SIT DOWN AND FEEL HOPELESS. THERE'S
 TOO MUCH WORK TO DO."`
   },
   {
+    active: false,
     title: "People Crave Two Things",
     author: "Malidoma Some",
     context: "OCR'd from UUMF Binder 5, p.23; needs proofreading",
@@ -2533,6 +2640,7 @@ world around them is blind to it.
 oy`
   },
   {
+    active: false,
     title: "J Prayer for All Beings",
     author: "Joanna Macy",
     context: "OCR'd from UUMF Binder 5, p.24; needs proofreading",
@@ -2559,6 +2667,7 @@ you, as there was for our ancestors, blue sky, fruitful land,
 clear waters.`
   },
   {
+    active: false,
     title: "Pushing Throug",
     author: "Rilke",
     context: "OCR'd from UUMF Binder 5, p.25; needs proofreading",
@@ -2580,6 +2689,7 @@ to me,
 and my great grief cry will happen to you.`
   },
   {
+    active: false,
     title: "Religion oe",
     author: "Vincent B. Silliman",
     context: "OCR'd from UUMF Binder 5, p.26; needs proofreading",
@@ -2608,6 +2718,7 @@ Holding before our eyes a prospect of the better life for
 humankind, which each may help to ake actual.`
   },
   {
+    active: false,
     title: "Fall Renewal 2016 (Opening/Closing)",
     author: "Oak Dog",
     context: "OCR'd from UUMF Binder 5, p.28; needs proofreading",
@@ -2645,6 +2756,7 @@ Until we meet again. .
 ve`
   },
   {
+    active: false,
     title: "Terms and Symbolism",
     author: "",
     context: "OCR'd from UUMF Binder 5, p.29; needs proofreading",
@@ -2669,6 +2781,7 @@ separate the Self from the Beloved
 Joseph The son of Jacob, symbol of Divine Beauty`
   },
   {
+    active: false,
     title: ". The Core of Masculinity",
     author: "Rumi",
     context: "OCR'd from UUMF Binder 5, p.30; needs proofreading",
@@ -2707,6 +2820,7 @@ who empty the self
 and have only clear being there.`
   },
   {
+    active: false,
     title: "F ~~ When from that tree, feathers and wings sprout",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.02; needs proofreading",
@@ -2732,6 +2846,7 @@ I
 Rumi I`
   },
   {
+    active: false,
     title: "The Guest House",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.03; needs proofreading",
@@ -2755,6 +2870,7 @@ because each has been sent
 as a guide from beyond. Rumi`
   },
   {
+    active: false,
     title: "Quietness",
     author: "Rumi",
     context: "OCR'd from UUMF Binder 6, p.04; needs proofreading",
@@ -2788,6 +2904,7 @@ The speechless full moon
 comes out now.`
   },
   {
+    active: false,
     title: "Say Yes QUICKLY po. 2s",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.05; needs proofreading",
@@ -2815,6 +2932,7 @@ from before the beginning of the universe.
 Rumi- translated by Coleman Barks and John Moyn`
   },
   {
+    active: false,
     title: "Checkmate by Rumi",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.06; needs proofreading",
@@ -2860,6 +2978,7 @@ and the bitter acid of grief, - I
 and you'll become lovely, and very strong. I`
   },
   {
+    active: false,
     title: "fo If you can’t do this work yourself, don’t worry,",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.07; needs proofreading",
@@ -2874,6 +2993,7 @@ with Hallaj’s voice,
 J trust you to kill me.`
   },
   {
+    active: false,
     title: "When a frog slips into the water, the snake",
     author: "Rumi",
     context: "OCR'd from UUMF Binder 6, p.08; needs proofreading",
@@ -2897,6 +3017,7 @@ Or shall I squeeze more juice from this?
 Who am I, my friend?`
   },
   {
+    active: false,
     title: "Who Makes These Changes?",
     author: "Rumi",
     context: "OCR'd from UUMF Binder 6, p.09; needs proofreading",
@@ -2913,6 +3034,7 @@ I should be suspicious
 of what I want.`
   },
   {
+    active: false,
     title: "To Risk",
     author: "Anonymous",
     context: "OCR'd from UUMF Binder 6, p.10; needs proofreading",
@@ -2934,6 +3056,7 @@ Anonymous I °
 U2 Ar`
   },
   {
+    active: false,
     title: "Risk",
     author: "Michelle Mckee",
     context: "OCR'd from UUMF Binder 6, p.11; needs proofreading",
@@ -2969,6 +3092,7 @@ Then to have no memories worth
 tL ‘ fv AY`
   },
   {
+    active: false,
     title: "-~ RITUALS WILL INDEED HAVE",
     author: "CONSEQUENCES- ALL OF THEM HEL",
     context: "OCR'd from UUMF Binder 6, p.12; needs proofreading",
@@ -2988,6 +3112,7 @@ Karl Marlantes
 From: “What it is Like to Go to War”`
   },
   {
+    active: false,
     title: "RITUALS",
     author: "Robert Fulghum",
     context: "OCR'd from UUMF Binder 6, p.14; needs proofreading",
@@ -3006,6 +3131,7 @@ become sacred.
 Is this so?`
   },
   {
+    active: false,
     title: "7 A Ritual to Reading to Each O",
     author: "William Stafford I",
     context: "OCR'd from UUMF Binder 6, p.15; needs proofreading",
@@ -3032,6 +3158,7 @@ maybe-- should be clear: the darkness around us is
 deep. I`
   },
   {
+    active: false,
     title: "a Rituals",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.16; needs proofreading",
@@ -3055,6 +3182,7 @@ Robert Fulgrums.book..
 From Time to Time - Rituals of our Lives”`
   },
   {
+    active: false,
     title: "See Clearly |",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.18; needs proofreading",
@@ -3062,6 +3190,7 @@ From Time to Time - Rituals of our Lives”`
 Act without hesitation !!!`
   },
   {
+    active: false,
     title: "Se. Today tor What i+",
     author: "J",
     context: "OCR'd from UUMF Binder 6, p.19; needs proofreading",
@@ -3083,6 +3212,7 @@ is the only day there is.
 (Frederick Buechner, b. 1926)`
   },
   {
+    active: false,
     title: "LS cs",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.20; needs proofreading",
@@ -3098,6 +3228,7 @@ Seek that which is
 But is not apparent.`
   },
   {
+    active: false,
     title: "#eoo TO Serve the People",
     author: "Saadi",
     context: "OCR'd from UUMF Binder 6, p.21; needs proofreading",
@@ -3112,6 +3243,7 @@ member, I
 The others cannot stay atrest. _`
   },
   {
+    active: false,
     title: ") Sincere Listenin",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.22; needs proofreading",
@@ -3128,6 +3260,7 @@ truly in the present moment.
 May it be so. a`
   },
   {
+    active: false,
     title: "Anthony Mtuaswa Johnson",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.23; needs proofreading",
@@ -3176,6 +3309,7 @@ Me, I’m just a sinner in Winter,
 A ‘wanna be angel in Fall.`
   },
   {
+    active: false,
     title: "Quote from movie",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.24; needs proofreading",
@@ -3194,6 +3328,7 @@ Exactly,.... Life just wouldn’t be worth
 living, would it?”`
   },
   {
+    active: false,
     title: "Sometimes",
     author: "David Whyte",
     context: "(Everything Is Waiting for You) — OCR'd from UUMF Binder 6, p.25; needs proofreading",
@@ -3243,6 +3378,7 @@ that have no right
 to go away.`
   },
   {
+    active: false,
     title: "A SONG OF LIFE",
     author: "Albert J. Atkins (1905-San Francisco) I",
     context: "OCR'd from UUMF Binder 6, p.26; needs proofreading",
@@ -3272,6 +3408,7 @@ trees of the woodland, until all the voices of Nature blend
 in one grand symphony- this is the song of life.`
   },
   {
+    active: false,
     title: "7 Sorrow Has",
     author: "Steve McCord",
     context: "OCR'd from UUMF Binder 6, p.27; needs proofreading",
@@ -3303,6 +3440,7 @@ Like a noose or black ice, sorrow gives us the slip,
 Or the finger, or the next dance.`
   },
   {
+    active: false,
     title: "_ #80 SOrrow will one day turn to joy.",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.28; needs proofreading",
@@ -3315,6 +3453,7 @@ Paul Robbson I
 dott`
   },
   {
+    active: false,
     title: "Spirit of the Moment",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.29; needs proofreading",
@@ -3337,6 +3476,7 @@ open to ail that expands our awareness, and welcome
 all to emtcr our embrace.`
   },
   {
+    active: false,
     title: "Start Close In",
     author: "David Whyte",
     context: "OCR'd from UUMF Binder 6, p.30; needs proofreading",
@@ -3362,6 +3502,7 @@ or the third, start with the first thing close in,
 the step you don’t want to take.`
   },
   {
+    active: false,
     title: "Two Friends were walking through the desert.",
     author: "",
     context: "OCR'd from UUMF Binder 6, p.31; needs proofreading",
@@ -3404,6 +3545,7 @@ wovl a
 L/ TC`
   },
   {
+    active: false,
     title: "STORIES",
     author: "Reid Belton -agéa",
     context: "OCR'd from UUMF Binder 7, p.02; needs proofreading",
@@ -3419,6 +3561,7 @@ speaking the eternal sadness and the
 blissful spells of happiness.`
   },
   {
+    active: false,
     title: "SUFFERING IN",
     author: "SACRED SPACE",
     context: "OCR'd from UUMF Binder 7, p.03; needs proofreading",
@@ -3430,6 +3573,7 @@ but couuldn’t suffer alone.
 OO co`
   },
   {
+    active: false,
     title: "The Summer Da",
     author: "Mary Oliver",
     context: "OCR'd from UUMF Binder 7, p.04; needs proofreading",
@@ -3459,6 +3603,7 @@ Tell me, what is it you plan to do with
 your one wild and precious life?`
   },
   {
+    active: false,
     title: "Stay in the Place You ArePlanted",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.05; needs proofreading",
@@ -3482,6 +3627,7 @@ By the beauty of those whom you touch,
 oe ee I`
   },
   {
+    active: false,
     title: "422 · Surely the Lord Is in This Place",
     author: "Singing the Living Tradition, Reading 422",
     context: "OCR'd from UUMF Binder 7, p.06; needs proofreading",
@@ -3490,6 +3636,7 @@ How awesome is this place! This is none other than the
 house (a place) of God, and this is the gate of heaven.`
   },
   {
+    active: false,
     title: "Sweat Lodge Prayer (ancien",
     author: "Author Unknown",
     context: "OCR'd from UUMF Binder 7, p.07; needs proofreading",
@@ -3519,6 +3666,7 @@ Let us walk the Red Road in Peace.
 ZA`
   },
   {
+    active: false,
     title: "Take This Sorrow",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.08; needs proofreading",
@@ -3528,6 +3676,7 @@ and it shall nourish thee I
 ‘till thou art strong again.`
   },
   {
+    active: false,
     title: "Taking a Risk",
     author: "Jane Lomas",
     context: "OCR'd from UUMF Binder 7, p.09; needs proofreading",
@@ -3554,6 +3703,7 @@ Or lay down like a possum playing dead
 Then you will never know, what treasures lay ahead`
   },
   {
+    active: false,
     title: "The Holy Longing",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.10; needs proofreading",
@@ -3581,6 +3731,7 @@ To die and so to grow,
 You are only a troubled guest on a dark earth.`
   },
   {
+    active: false,
     title: "There Is A Time",
     author: "The Dillards",
     context: "OCR'd from UUMF Binder 7, p.11; needs proofreading",
@@ -3602,6 +3753,7 @@ The frost will come and bring the harvest
 And you can sleep when day is done`
   },
   {
+    active: false,
     title: "The Toolbox",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.13; needs proofreading",
@@ -3665,6 +3817,7 @@ Opening it up to see what suits;
 And trying each tool till the deed is done.`
   },
   {
+    active: false,
     title: "Touching the Wild Man",
     author: "Robert Bly",
     context: "from Iron John: A Book About Men — OCR'd from UUMF Binder 7, p.16; needs proofreading",
@@ -3680,6 +3833,7 @@ and accept what’s dark down there,
 including the nourishing dark.`
   },
   {
+    active: false,
     title: "Transformative Ritual",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.17; needs proofreading",
@@ -3703,6 +3857,7 @@ I am the rite of passage to the voice of the heart’s soul
 I am the sacred space of ritual and of transformation.`
   },
   {
+    active: false,
     title: "The Traveler",
     author: "James ;dfg Freeman",
     context: "OCR'd from UUMF Binder 7, p.18; needs proofreading",
@@ -3729,6 +3884,7 @@ The Love that, looking through the shadows, sees
 That You and He and I are ever one.`
   },
   {
+    active: false,
     title: "Tread Gently into my Lif",
     author: "Anonymous",
     context: "OCR'd from UUMF Binder 7, p.19; needs proofreading",
@@ -3748,6 +3904,7 @@ Talk to me in love, and when I am secure in that
 a Revealing the fruit, the feast`
   },
   {
+    active: false,
     title: "Undone",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.20; needs proofreading",
@@ -3759,6 +3916,7 @@ Feeling vulnerable...then...
 Free by becoming undone.`
   },
   {
+    active: false,
     title: "Waking the Wild Man",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.21; needs proofreading",
@@ -3808,6 +3966,7 @@ Aman returning, his head held high
 a`
   },
   {
+    active: false,
     title: "The Way",
     author: "Edwin Muir",
     context: "OCR'd from UUMF Binder 7, p.23; needs proofreading",
@@ -3831,6 +3990,7 @@ And what will come at last?
 The way leads on. I S/ A`
   },
   {
+    active: false,
     title: "F Weathering",
     author: "-Fleur Adcock",
     context: "OCR'd from UUMF Binder 7, p.24; needs proofreading",
@@ -3862,6 +4022,7 @@ and to what my soul may wear I
 over its new complexion. I`
   },
   {
+    active: false,
     title: "Quotes from the cover of Martin Shaws c",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.25; needs proofreading",
@@ -3888,6 +4049,7 @@ myth-world closes. I .
 mo oo`
   },
   {
+    active: false,
     title: "We are not in this circle to convince, <",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.26; needs proofreading",
@@ -3899,6 +4061,7 @@ from those who do not feel and think as we (I)
 do.`
   },
   {
+    active: false,
     title: "We come together this morning (afternoon/nig)",
     author: "* Kathleen Mc Tigue",
     context: "OCR'd from UUMF Binder 7, p.27; needs proofreading",
@@ -3919,6 +4082,7 @@ is hallowed by our presence
 “- together.`
   },
   {
+    active: false,
     title: "iy We Let Go of Who we OUGH)",
     author: "and Embrace Who We A",
     context: "OCR'd from UUMF Binder 7, p.28; needs proofreading",
@@ -3945,6 +4109,7 @@ confident in our worthiness and our belonging...
 y REFRAIN:... WE LET GO ... g ©`
   },
   {
+    active: false,
     title: "We Lift Up Our Hearts in Thanks",
     author: "Sst",
     context: "OCR'd from UUMF Binder 7, p.29; needs proofreading",
@@ -3976,6 +4141,7 @@ We lift up our hearts in thanks
 this day`
   },
   {
+    active: false,
     title: "720 · We Remember Them",
     author: "Roland B. Gittelsohn (adapted)",
     context: "Singing the Living Tradition, Reading 720 — OCR'd from UUMF Binder 7, p.30; needs proofreading",
@@ -4005,6 +4171,7 @@ as we remember them.
 from Roland B. Gittelsohn (adapted) sd fr`
   },
   {
+    active: false,
     title: "Welcome to Our World",
     author: "",
     context: "OCR'd from UUMF Binder 7, p.31; needs proofreading",
@@ -4025,6 +4192,7 @@ But alive to ourselves and to others.
 (Author unknown) Welcome to Our World`
   },
   {
+    active: false,
     title: "What is Required?",
     author: "",
     context: "OCR'd from UUMF Binder 8, p.03; needs proofreading",
@@ -4043,6 +4211,7 @@ Micah
 I sot`
   },
   {
+    active: false,
     title: "What the Living Do",
     author: "Marie Howe",
     context: "OCR'd from UUMF Binder 8, p.04; needs proofreading",
@@ -4090,6 +4259,7 @@ for my own blowing hair, chapped face, and unbuttoned coat that I'm speechless:
 I am living. I remember you.`
   },
   {
+    active: false,
     title: "sees What we call a beginning..",
     author: "",
     context: "OCR'd from UUMF Binder 8, p.06; needs proofreading",
@@ -4110,6 +4280,7 @@ TIS. Elliot
 sv`
   },
   {
+    active: false,
     title: "What Will Matter",
     author: "",
     context: "OCR'd from UUMF Binder 8, p.07; needs proofreading",
@@ -4134,6 +4305,7 @@ It won't matter whether you were beautiful or brilliant.
 Even you gender and skin color will be irrelevant.`
   },
   {
+    active: false,
     title: "ail So what will matter?",
     author: "Author Michael Josephson",
     context: "OCR'd from UUMF Binder 8, p.08; needs proofreading",
@@ -4161,6 +4333,7 @@ It’s not a matter of circumstance but of choice:
 Choose to live a life that matters.`
   },
   {
+    active: false,
     title: "Mary Oliver -",
     author: "",
     context: "OCR'd from UUMF Binder 8, p.09; needs proofreading",
@@ -4192,6 +4365,7 @@ I don’t want to end up simply having visited this world.
 K&S`
   },
   {
+    active: false,
     title: "re Com 3",
     author: "Joe",
     context: "OCR'd from UUMF Binder 8, p.10; needs proofreading",
@@ -4216,6 +4390,7 @@ are simply
 here.`
   },
   {
+    active: false,
     title: "Ming D. Liu",
     author: "",
     context: "OCR'd from UUMF Binder 8, p.11; needs proofreading",
@@ -4234,6 +4409,7 @@ lam made from all these people and moments...
 This is who I am.`
   },
   {
+    active: false,
     title: "Why Are You So Afraid",
     author: "",
     context: "OCR'd from UUMF Binder 8, p.12; needs proofreading",
@@ -4244,6 +4420,7 @@ A hundred voices will thunder messages
 That you long to hear.`
   },
   {
+    active: false,
     title: "You¢ Are Searching 7",
     author: "Rumi",
     context: "OCR'd from UUMF Binder 8, p.13; needs proofreading",
@@ -4255,6 +4432,7 @@ I What you seekfor
 You become.`
   },
   {
+    active: false,
     title: "a “Womb ofthe World",
     author: "",
     context: "OCR'd from UUMF Binder 8, p.14; needs proofreading",
@@ -4279,6 +4457,7 @@ Knowing I am whole again. — ;
 i`
   },
   {
+    active: false,
     title: "When You Thought | Wasn’t Lool",
     author: "",
     context: "OCR'd from UUMF Binder 8, p.15; needs proofreading",
@@ -4327,6 +4506,7 @@ and wanted to say, “Thanks for all the things I saw when
 you thought I wasn’t looking. GEE`
   },
   {
+    active: false,
     title: "Water From the Well of Tears",
     author: "UU Men's Fellowship",
     context: "Looking Within and Exploring Our Souls — OCR'd from UUMF Binder 8, p.17; needs proofreading",
@@ -4373,6 +4553,7 @@ Sx We are reminded at every turn that water, which falls from our
 = eyes as tears, is also the source and substance of all life. al`
   },
   {
+    active: false,
     title: "The Sweet Air Outside",
     author: "UU Men's Fellowship",
     context: "Risking Vulnerability by Sharing Our Stories — OCR'd from UUMF Binder 8, p.18; needs proofreading",
@@ -4426,6 +4607,7 @@ GR 55
 bY AS,`
   },
   {
+    active: false,
     title: "The Fire of the Fellowship",
     author: "UU Men's Fellowship",
     context: "Creating Rituals and Sacred Space — OCR'd from UUMF Binder 8, p.19; needs proofreading",
@@ -4466,6 +4648,7 @@ ss Touching the wild man within can be daunting, intimidating ox
 SA OSORIO ON AI AIM AIC AIAIAIAIAAIAIAALAIAI AIA AIAN BS)`
   },
   {
+    active: false,
     title: "Your Choice",
     author: "Anonymous",
     context: "OCR'd from UUMF Binder 8, p.20; needs proofreading",
@@ -4495,6 +4678,7 @@ and to go on happily...
 7 . Knowing that. Iloved you.`
   },
   {
+    active: false,
     title: "a Wild Geese",
     author: "Mary Oliver",
     context: "OCR'd from UUMF Binder 8, p.21; needs proofreading",
@@ -4518,6 +4702,7 @@ over and over announcing your place
 in the family of things.`
   },
   {
+    active: false,
     title: "We learn in our guts, not just",
     author: "Zon teacher Jko Beck",
     context: "OCR'd from UUMF Binder 8, p.22; needs proofreading",
@@ -4532,6 +4717,7 @@ personal wants, but in
 fulfilling the needs of life.`
   },
   {
+    active: false,
     title: "F a",
     author: "",
     context: "OCR'd from UUMF Binder 8, p.26; needs proofreading",
@@ -4574,6 +4760,7 @@ We revel in each others joys And realize the power within you
 : . , - Mel Cole`
   },
   {
+    active: false,
     title: "How We Are Friends",
     author: "Oak Dog",
     context: "(Oak Dog to Tom Winnett) — two-column / call-and-response layout in source; needs a human read-through to confirm voicing order — OCR'd from UUMF Binder 3, p.19; needs proofreading",
@@ -4652,6 +4839,7 @@ with all my heart,
 Oak Dog`
   },
   {
+    active: false,
     title: "Remembering",
     author: "",
     context: "(companion piece to \"Risk\", written sideways on the same page) — OCR'd from UUMF Binder 6, p.11b; needs proofreading",

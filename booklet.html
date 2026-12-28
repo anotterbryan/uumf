@@ -413,7 +413,7 @@ if (pb && typeof poems !== 'undefined') {
   const subh = document.createElement('div');
   subh.className = 'p-subhead';
   subh.innerHTML = `<span class="lbl">Transcending Mystery and Wonder</span><em>The Celebration of Life</em>`;
-  poems.forEach((p, i) => {
+  poems.filter(p => p.active !== false).forEach((p, i) => {
     if (i === 1) pb.appendChild(subh);
     const d = document.createElement('div');
     d.className = 'poem-item';
