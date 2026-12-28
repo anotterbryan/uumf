@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>UU Men's Fellowship — Handbook (Print-Friendly) · 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+/* ── PRINT-FRIENDLY / INK-SAVING EDITION ──
+   Same content and layout as the full-color handbook, but every colored
+   fill and tinted background has been stripped out: black text on plain
+   white, with only thin black rules and borders for structure. Meant for
+   home/office printers where the full-color edition would burn a lot of
+   ink or toner — not a reskin of the website itself. */
+:root{--ink:#000;--parch:#fff;--gold:#000;--burnt:#000;--burnt-dk:#000;--gold-lt:#000;--ink-lt:#333;--smoke:#fff;--parch-dk:#999;}
+@page{size:letter;margin:0.75in 0.85in;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Crimson Pro',Georgia,serif;font-size:12.5pt;line-height:1.6;color:#000;background:#fff;}
+h1,h2,h3,h4{font-family:'Playfair Display',Georgia,serif;font-weight:700;line-height:1.2;}
+.lbl{font-family:'Bebas Neue',Arial,sans-serif;font-size:9pt;letter-spacing:0.2em;color:#000;text-transform:uppercase;margin-bottom:5pt;display:block;}
+.rule{width:50pt;height:1.5pt;background:#000;margin:9pt 0 14pt;}
+
+/* cover */
+.cover{text-align:center;padding-top:1.4in;page-break-after:always;}
+.cover svg{stroke:#000;margin-bottom:22pt;}
+.cover .k1{font-family:'Bebas Neue',Arial,sans-serif;font-size:10pt;letter-spacing:0.3em;color:#000;margin-bottom:12pt;}
+.cover h1{font-size:40pt;font-weight:900;color:#000;line-height:1.1;margin-bottom:8pt;}
+.cover h1 em{color:#000;font-style:italic;}
+.cover .sub{font-family:'Playfair Display',Georgia,serif;font-size:19pt;font-weight:700;color:#000;margin-bottom:10pt;}
+.cover .desc{font-size:12pt;font-style:italic;color:#333;max-width:4.2in;margin:0 auto;line-height:1.7;}
+.cover .yr{margin-top:60pt;font-family:'Bebas Neue',Arial,sans-serif;font-size:10.5pt;letter-spacing:0.25em;color:#333;}
+.cover .edition-badge{display:inline-block;margin-top:18pt;border:1pt solid #000;border-radius:3pt;padding:5pt 14pt;font-family:'Bebas Neue',Arial,sans-serif;font-size:9pt;letter-spacing:0.18em;text-transform:uppercase;color:#000;}
+
+/* section header bar — no fill, just a bottom rule, so it isn't a full-width
+   colored band on every section */
+.sec-head{background:none;color:#000;margin:0 -0.85in 18pt;padding:16pt 0.85in 10pt;border-bottom:1.5pt solid #000;page-break-before:always;page-break-inside:avoid;}
+.sec-head .lbl{color:#333;}
+.sec-head h2{font-size:22pt;color:#000;}
+.sec-head h2 em{color:#000;font-style:italic;}
+h2{font-size:18pt;color:#000;margin-bottom:7pt;}
+h2 em{font-style:italic;color:#000;}
+h3{font-size:13.5pt;color:#000;margin-bottom:6pt;margin-top:14pt;}
+p{margin-bottom:9pt;font-size:12.5pt;line-height:1.6;color:#000;}
+section{margin-bottom:8pt;}
+
+.v-item{display:flex;gap:12pt;margin-bottom:12pt;page-break-inside:avoid;}
+.v-num{font-family:'Bebas Neue',Arial,sans-serif;font-size:16pt;color:#000;min-width:26pt;line-height:1;padding-top:2pt;}
+.v-text strong{font-family:'Playfair Display',Georgia,serif;font-size:13pt;display:block;margin-bottom:2pt;color:#000;}
+.v-text p{margin-bottom:0;font-size:12pt;}
+
+.read-aloud{background:none;border:1pt solid #000;border-left:3pt solid #000;padding:11pt 13pt;margin-bottom:9pt;page-break-inside:avoid;}
+.read-aloud strong{font-family:'Playfair Display',Georgia,serif;font-size:11.5pt;display:block;margin-bottom:5pt;color:#000;}
+.read-aloud .ra-cue{font-size:9.5pt;color:#000;font-style:italic;margin-bottom:4pt;}
+.read-aloud .ra-quote{font-size:11pt;font-style:italic;color:#000;line-height:1.6;margin-bottom:0;}
+.read-aloud .ra-instr{font-size:10.5pt;color:#000;margin-bottom:0;}
+
+.toc-row{display:flex;justify-content:space-between;align-items:baseline;padding:6pt 0;border-bottom:1px dotted #999;}
+.toc-row:last-child{border-bottom:none;}
+.toc-title{font-weight:600;color:#000;font-size:12.5pt;}
+.toc-detail{font-size:11pt;font-style:italic;color:#333;}
+
+.leader-grid{display:grid;grid-template-columns:1fr 1fr;gap:10pt;margin-top:14pt;}
+.leader-card{border:1pt solid #000;background:none;padding:11pt;page-break-inside:avoid;}
+.leader-role{font-family:'Bebas Neue',Arial,sans-serif;font-size:8.5pt;letter-spacing:0.15em;color:#000;margin-bottom:3pt;}
+.leader-name{font-family:'Playfair Display',Georgia,serif;font-size:13pt;font-weight:700;color:#000;margin-bottom:2pt;}
+.leader-contact{font-size:10.5pt;color:#333;margin-bottom:0;}
+
+.chant-grid{display:grid;grid-template-columns:1fr 1fr;gap:10pt;margin-top:12pt;}
+.chant-box{border:1pt solid #000;background:none;padding:11pt;page-break-inside:avoid;}
+.ch-num{font-family:'Bebas Neue',Arial,sans-serif;font-size:8.5pt;letter-spacing:0.15em;color:#000;margin-bottom:3pt;}
+.ch-title{font-family:'Playfair Display',Georgia,serif;font-size:12pt;font-weight:700;color:#000;margin-bottom:6pt;}
+.ch-lyrics{font-size:10.5pt;color:#000;line-height:1.55;white-space:pre-line;}
+.ch-note{font-size:9.5pt;color:#333;font-style:italic;margin-top:5pt;line-height:1.4;}
+
+.song-item{margin-bottom:18pt;border-top:1px solid #999;padding-top:14pt;page-break-inside:avoid;}
+.song-item:first-child{border-top:none;padding-top:0;}
+.s-hymn{font-family:'Bebas Neue',Arial,sans-serif;font-size:8.5pt;letter-spacing:0.15em;color:#000;margin-bottom:3pt;}
+.s-title{font-family:'Playfair Display',Georgia,serif;font-size:14pt;font-weight:700;color:#000;margin-bottom:2pt;}
+.s-author{font-size:10.5pt;color:#333;font-style:italic;margin-bottom:9pt;}
+.s-stanza{font-size:11.5pt;line-height:1.55;color:#000;margin-bottom:8pt;}
+.s-note{font-size:9.5pt;color:#333;font-style:italic;margin-top:5pt;}
+
+/* Poems: the full-color edition uses a dramatic solid-ink full-bleed page;
+   here it's plain white with a top/bottom rule instead, so it doesn't
+   print as a solid black block. */
+.poem-wrap{background:none;margin:0 -0.85in;padding:22pt 0.85in 30pt;border-top:1.5pt solid #000;border-bottom:1.5pt solid #000;}
+.p-subhead{margin:16pt 0 16pt;}
+.p-subhead .lbl{color:#000;}
+.p-subhead em{display:block;color:#333;font-style:italic;font-size:11pt;}
+.poem-item{margin-bottom:18pt;page-break-inside:avoid;}
+.p-title{font-family:'Playfair Display',Georgia,serif;font-size:13pt;font-weight:700;color:#000;margin-bottom:2pt;}
+.p-author{font-size:9.5pt;color:#333;font-style:italic;margin-bottom:7pt;}
+.p-text{font-size:11pt;line-height:1.6;color:#000;white-space:pre-line;}
+
+.history-block{border-left:3pt solid #000;background:none;padding:13pt 15pt;margin-bottom:14pt;page-break-inside:avoid;border:1pt solid #000;border-left-width:3pt;}
+.history-block.alt{border-left-color:#000;}
+.hb-label{font-family:'Bebas Neue',Arial,sans-serif;font-size:8.5pt;letter-spacing:0.2em;color:#000;margin-bottom:5pt;}
+.hb-title{font-family:'Playfair Display',Georgia,serif;font-size:13pt;font-weight:700;color:#000;margin-bottom:6pt;}
+.history-block p{font-size:11.5pt;margin-bottom:7pt;}
+.history-block p:last-child{margin-bottom:0;}
+
+.link-item{border:1pt solid #000;background:none;padding:14pt 16pt;margin-bottom:13pt;page-break-inside:avoid;}
+.link-label{font-family:'Bebas Neue',Arial,sans-serif;font-size:9pt;letter-spacing:0.15em;color:#000;margin-bottom:6pt;}
+.link-url{font-family:'Crimson Pro',Georgia,serif;font-size:12pt;color:#000;word-break:break-all;margin-bottom:0;}
+
+.back-cover{background:none;color:#000;text-align:center;padding:1.6in 0.3in 0;page-break-before:always;border-top:1.5pt solid #000;}
+.back-cover svg{stroke:#000;opacity:1;margin-bottom:18pt;}
+.back-cover .quote{font-family:'Playfair Display',Georgia,serif;font-size:13pt;font-style:italic;color:#333;line-height:1.7;max-width:4.3in;margin:0 auto 22pt;}
+.back-cover .r{width:44pt;height:1pt;background:#000;margin:0 auto 22pt;}
+.back-cover .k{font-family:'Bebas Neue',Arial,sans-serif;font-size:9pt;letter-spacing:0.2em;color:#000;margin-bottom:5pt;}
+.back-cover .k2{font-family:'Bebas Neue',Arial,sans-serif;font-size:8.5pt;letter-spacing:0.15em;color:#333;margin-bottom:18pt;}
+.back-cover .note{font-family:'Crimson Pro',Georgia,serif;font-size:10.5pt;color:#333;font-style:italic;}
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <svg viewBox="0 0 24 24" width="70" height="70" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 10 C10 7 13 5 12 2 C11 5 14 7 12 10 Z"/>
+    <path d="M6 10 C6 14 8.5 16 12 16 C15.5 16 18 14 18 10"/>
+    <line x1="12" y1="16" x2="12" y2="20"/>
+    <line x1="8" y1="20" x2="16" y2="20"/>
+  </svg>
+  <div class="k1">First Unitarian Universalist Church of San Diego</div>
+  <h1>UU Men's<br><em>Fellowship</em></h1>
+  <div class="sub">Handbook</div>
+  <div class="rule" style="margin:10pt auto 22pt;"></div>
+  <div class="desc">Order of Service · Norms &amp; Traditions<br>Chants · Songs &amp; Hymns · Poems &amp; Readings</div>
+  <div class="yr">2026</div>
+  <div class="edition-badge">Print-Friendly · Ink-Saving Edition</div>
+  <div style="margin-top:14pt; font-family:'Crimson Pro',Georgia,serif; font-size:9.5pt; font-style:italic; color:#333;">Compiled &amp; designed by Bryan Lane</div>
+</div>
+
+<!-- TOC -->
+<div>
+  <span class="lbl">Contents</span>
+  <h2 style="margin-bottom:4pt;">Table of <em>Contents</em></h2>
+  <div class="rule"></div>
+  <div class="toc-row"><span class="toc-title">About the Fellowship</span><span class="toc-detail">Mission, values &amp; leadership</span></div>
+  <div class="toc-row"><span class="toc-title">Order of Service</span><span class="toc-detail">The Fourth Monday script</span></div>
+  <div class="toc-row"><span class="toc-title">Norms &amp; Traditions</span><span class="toc-detail">Nine fellowship agreements</span></div>
+  <div class="toc-row"><span class="toc-title">The Chants</span><span class="toc-detail">Chants with full lyrics</span></div>
+  <div class="toc-row"><span class="toc-title">Songs &amp; Hymns</span><span class="toc-detail">Songs with full lyrics</span></div>
+  <div class="toc-row"><span class="toc-title">Poems &amp; Readings</span><span class="toc-detail">Poems and readings</span></div>
+  <div class="toc-row"><span class="toc-title">Our History</span><span class="toc-detail">Roots, the mountains &amp; what endures</span></div>
+  <div class="toc-row"><span class="toc-title">Links &amp; Resources</span><span class="toc-detail">Church, website &amp; source code</span></div>
+  <p style="margin-top:20pt;font-size:10.5pt;font-style:italic;color:var(--ink-lt);">This is the practical member's handbook — the script and reference for running a gathering.</p>
+</div>
+
+<!-- ABOUT -->
+<div class="sec-head"><span class="lbl">Who We Are</span><h2>About the <em>Fellowship</em></h2></div>
+<p>Men deepening who we are — as brothers, sons, fathers, grandfathers, husbands, and partners.</p>
+<h3>Our Mission</h3>
+<p>Our mission is to support men in the quest for lives of compassion, integrity, responsibility, and balance.</p>
+<p>Through mutually supportive work, our fellowship seeks to help men in their development as sons... Fathers... Brothers... Companions and members of society.</p>
+<p>We are a caring, intentionally diverse brotherhood, committed to social justice and offering opportunities for intimate sharing, personal growth, and spiritual deepening.</p>
+<p>You don't need to be a member of First UU San Diego, and you don't need to identify with any religion. You just need to be a man who wants deeper community.</p>
+
+<div style="margin-top:20pt;">
+  <span class="lbl">Mission — Core Values</span>
+  <h2 style="margin-bottom:4pt;">Our <em>Values</em></h2>
+  <div class="rule"></div>
+  <div class="v-item"><div class="v-num">01</div><div class="v-text"><strong>Compassion</strong><p>For ourselves and those around us — without condition or reserve.</p></div></div>
+  <div class="v-item"><div class="v-num">02</div><div class="v-text"><strong>Integrity</strong><p>Showing up honestly in all our relationships, especially the hard ones.</p></div></div>
+  <div class="v-item"><div class="v-num">03</div><div class="v-text"><strong>Responsibility</strong><p>To our families, our communities, and the wider world we share.</p></div></div>
+  <div class="v-item"><div class="v-num">04</div><div class="v-text"><strong>Balance</strong><p>Nurturing our whole selves — mind, body, and spirit.</p></div></div>
+</div>
+
+<div style="margin-top:18pt;">
+  <span class="lbl">Who to Reach</span>
+  <h2 style="margin-bottom:4pt;">Leadership &amp; <em>Contacts</em></h2>
+  <div class="rule"></div>
+  <p>The UUMF is guided by a Steering Committee operating on a consensus model. All members are welcome to participate in governance.</p>
+  <div class="leader-grid">
+    <div class="leader-card"><div class="leader-role">Co-Convener</div><div class="leader-name">Jim Hurtado</div><div class="leader-contact">Monthly meetings &amp; general info</div></div>
+    <div class="leader-card"><div class="leader-role">Co-Convener</div><div class="leader-name">Chris Guelich</div><div class="leader-contact">Steering Committee &amp; direction</div></div>
+    <div class="leader-card"><div class="leader-role">Renewals Contact</div><div class="leader-name">Mike Dorfi</div><div class="leader-contact">Fall &amp; Spring renewal weekends — 619-887-1748</div></div>
+    <div class="leader-card"><div class="leader-role">Focus Group Coordinator</div><div class="leader-name">[Name]</div><div class="leader-contact">Focus group placement &amp; formation</div></div>
+  </div>
+</div>
+
+<!-- ORDER OF SERVICE -->
+<div class="sec-head"><span class="lbl">Each Fourth Monday</span><h2>Order of <em>Service</em></h2></div>
+<p>Our evening follows a consistent rhythm — familiar enough to feel like home, open enough to hold whatever arises.</p>
+<div class="v-item"><div class="v-num">6–7</div><div class="v-text"><strong>Potluck Dinner</strong><p>Arrive, share food, and connect informally. First-timers never need to bring a dish — just come as you are.</p></div></div>
+<div class="v-item"><div class="v-num">7pm</div><div class="v-text"><strong>Welcome Circle Opens</strong><p>We come together as a group and open the circle with four elements. The facilitator (or any member) can read the passages below aloud.</p></div></div>
+
+<div style="margin-top:18pt;">
+  <span class="lbl">Welcome Circle — Read Aloud</span>
+  <div class="rule"></div>
+  <div class="read-aloud">
+    <strong>1. Mission Statement</strong>
+    <p class="ra-cue">Facilitator reads aloud:</p>
+    <p class="ra-quote">"Our mission is to support men in the quest for lives of compassion, integrity, responsibility, and balance. We are a caring, intentionally diverse brotherhood, committed to social justice, and offering opportunities for intimate sharing, personal growth, and spiritual deepening. Our goal as a fellowship is that after each gathering, we can say to ourselves that we know a little more about ourselves as men, sons, and brothers."</p>
+  </div>
+  <div class="read-aloud">
+    <strong>2. Lighting of the Chalice</strong>
+    <p class="ra-instr">A chalice is lit to mark the opening of our shared space. Suggested words (customize as you like):</p>
+    <p class="ra-quote">"We light this chalice to mark the beginning of our time together — a symbol of the light we bring to one another, and the truth we seek in community."</p>
+  </div>
+  <div class="read-aloud">
+    <strong>3. Gong of the Bowl</strong>
+    <p class="ra-instr" style="margin-bottom:0;">Ring the bowl once. Allow the sound to fade into silence — a slow count of ten — before speaking again. A moment of collective stillness; we arrive together before we begin.</p>
+  </div>
+  <div class="read-aloud">
+    <strong>4. Confidentiality Statement</strong>
+    <p class="ra-cue">Facilitator reads aloud:</p>
+    <p class="ra-quote">"The fellowship is built upon trust that what is shared in ALL the circles is to be held in the strictest of confidence!"</p>
+  </div>
+</div>
+
+<div style="margin-top:18pt;">
+  <div class="v-item"><div class="v-num">7–8</div><div class="v-text"><strong>Circle Check-In</strong><p>Each man takes a turn to share how he's doing — what's alive for him, what he's carrying or celebrating. No cross-talk. No advice. Just being heard.</p></div></div>
+  <div class="v-item"><div class="v-num">8–9</div><div class="v-text"><strong>Small Groups</strong><p>We break into smaller circles to go deeper — sharing responses to questions or themes, supporting one another. After small group time, we return as a full circle.</p></div></div>
+  <div class="v-item"><div class="v-num">9pm</div><div class="v-text"><strong>Closing Circle</strong><p>We close with a poem, song, or chant together — then clean up, stack chairs, and put the space back as we found it.</p></div></div>
+</div>
+
+<!-- NORMS -->
+<div class="sec-head"><span class="lbl">How We Be Together</span><h2>Norms &amp; <em>Traditions</em></h2></div>
+<p>Our official Gathering Guidelines, verbatim — plus two long-standing practices that round out how we hold the space together.</p>
+<div style="margin-top:14pt;">
+  <div class="v-item"><div class="v-num">01</div><div class="v-text"><strong>Confidentiality</strong><p>The fellowship is built upon trust that what is shared in ALL the circles is to be held in the strictest of confidence!</p></div></div>
+  <div class="v-item"><div class="v-num">02</div><div class="v-text"><strong>The Right to Reticence</strong><p>Share only as deep as you are comfortable.</p></div></div>
+  <div class="v-item"><div class="v-num">03</div><div class="v-text"><strong>Use "I" Statements</strong><p>Tell YOUR story and how YOU feel.</p></div></div>
+  <div class="v-item"><div class="v-num">04</div><div class="v-text"><strong>Active Listening</strong><p>No cross talk.</p></div></div>
+  <div class="v-item"><div class="v-num">05</div><div class="v-text"><strong>Give No Advice</strong><p>Unless requested, and usually after the gathering.</p></div></div>
+  <div class="v-item"><div class="v-num">06</div><div class="v-text"><strong>Speak Loudly</strong><p>So that all can hear and understand your story.</p></div></div>
+  <div class="v-item"><div class="v-num">07</div><div class="v-text"><strong>Allow Time for Everyone to Share</strong><p>Before you share a second time.</p></div></div>
+  <div class="v-item"><div class="v-num">08</div><div class="v-text"><strong>Chants Are Sung Together</strong><p>Chants are sung three times — the first time robust, the second louder, the third quieter or hummed. The leader often steps up volume on key phrases. Tune out your inner critic and just sing.</p></div></div>
+  <div class="v-item"><div class="v-num">09</div><div class="v-text"><strong>The Potluck Is Part of the Gathering</strong><p>Breaking bread together is the first act of fellowship. Come early enough to share the meal. First-timers are never expected to bring food.</p></div></div>
+</div>
+
+<!-- CHANTS -->
+<div class="sec-head"><span class="lbl">Oral Tradition</span><h2>The <em>Chants</em></h2></div>
+<p>Chants are sung three times — robust, louder, then quieter or hummed. The leader often steps up volume on key phrases.</p>
+<div id="chantsBooklet" class="chant-grid"></div>
+
+<!-- SONGS -->
+<div class="sec-head"><span class="lbl">Songs &amp; Hymns</span><h2>Music of the <em>Fellowship</em></h2></div>
+<div id="songsBooklet"></div>
+
+<!-- POEMS -->
+<div class="sec-head" style="page-break-before:always;"><span class="lbl">Words That Hold Us</span><h2>Poems &amp; <em>Readings</em></h2></div>
+<div class="poem-wrap">
+  <div id="poemsBooklet"></div>
+</div>
+
+<!-- HISTORY -->
+<div class="sec-head"><span class="lbl">Where We Came From</span><h2>Our <em>History</em></h2></div>
+<p>The story of how a community of men came together — and why it has endured.</p>
+<div class="history-block alt" style="margin-top:14pt;">
+  <div class="hb-label">Roots</div>
+  <div class="hb-title">Our Home: First UU San Diego</div>
+  <p>The UUMF meets at <strong>First Unitarian Universalist Church of San Diego</strong> — one of the oldest congregations in the city. Unitarians first gathered here in 1873, when a small Sunday School met at Horton Hall on June 22 of that year. By 1877, the group had grown and formally organized as <em>The Unitarian Society of San Diego</em>.</p>
+  <p>The Hillcrest Campus — where the UUMF holds its Fourth Monday gatherings in the Common Room — was built in 1959. The church has been a center for liberal religion, free thought, and social justice in San Diego for over 150 years.</p>
+  <p>One of the church's founding members, <strong>Alonzo Erasmus Horton</strong> — the developer whose name still marks a neighborhood downtown — was among San Diego's early Unitarians seeking to establish a center for religious education and free thought.</p>
+</div>
+<div class="history-block">
+  <div class="hb-label">The Mountains</div>
+  <div class="hb-title">Camp de Benneville Pines</div>
+  <p>The UUMF's Spring Renewal takes place at <strong>Camp de Benneville Pines</strong>, a UU camp in the San Bernardino National Forest above Angelus Oaks — at 6,800 feet elevation, surrounded by pine, cedar, and oak. The camp was founded in 1961, purchased by UU congregations from San Diego to Santa Monica to Arizona pooling their resources together.</p>
+  <p>It remains one of the few UU-affiliated camps in the country and serves over 60 groups a year. For UUMF, it has been the setting for some of the most significant weekends in men's lives — the kind of experience that men return to year after year.</p>
+</div>
+<div class="history-block alt">
+  <div class="hb-label">Broader Movement</div>
+  <div class="hb-title">The Southern California UU Men's Network</div>
+  <p>UUMF is one of several UU men's fellowships in Southern California. The Fall Renewal near Julian brings these groups together for a multi-congregation gathering — men from San Diego to other UU churches across the region spending three days in the mountains together.</p>
+</div>
+<span class="lbl" style="margin-top:8pt;">The Thread</span>
+<h2 style="margin-bottom:4pt;">What Has <em>Endured</em></h2>
+<div class="rule"></div>
+<p>Whatever year the fellowship began, and whatever the specific story of its founding, certain things have remained constant: a circle of men showing up for each other, month after month. A table with food on it. A check-in round where every voice is heard. Chants sung together. The mountains, twice a year.</p>
+<p>The history is not only in the past. Every man who walks through the door for the first time is adding to it. Every Fourth Monday, every renewal, every focus group conversation — the story keeps going.</p>
+
+<!-- LINKS -->
+<div class="sec-head"><span class="lbl">Stay Connected</span><h2>Links &amp; <em>Resources</em></h2></div>
+<p>Where to find us online, and where this handbook's content lives.</p>
+<div class="link-item" style="margin-top:14pt;">
+  <div class="link-label">Our Church</div>
+  <div class="link-url"><strong>First Unitarian Universalist Church of San Diego</strong><br>https://www.firstuusandiego.org</div>
+</div>
+<div class="link-item">
+  <div class="link-label">UUMF on the Church Website</div>
+  <div class="link-url"><strong>Men's Fellowship — official page</strong><br>https://www.firstuusandiego.org/mens-fellowship.html</div>
+</div>
+<div class="link-item">
+  <div class="link-label">UUMF Website</div>
+  <div class="link-url"><strong>UU Men's Fellowship</strong><br>https://anotterbryan.github.io/uumf/</div>
+</div>
+<div class="link-item">
+  <div class="link-label">Source Code</div>
+  <div class="link-url"><strong>UUMF on GitHub</strong><br>https://github.com/anotterbryan/uumf</div>
+</div>
+<p style="margin-top:20pt; font-size:10.5pt; font-style:italic; color:var(--ink-lt);">This handbook and the UUMF website were compiled &amp; designed by Bryan Lane.</p>
+
+<!-- BACK COVER -->
+<div class="back-cover">
+  <svg viewBox="0 0 24 24" width="50" height="50" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 10 C10 7 13 5 12 2 C11 5 14 7 12 10 Z"/>
+    <path d="M6 10 C6 14 8.5 16 12 16 C15.5 16 18 14 18 10"/>
+    <line x1="12" y1="16" x2="12" y2="20"/>
+    <line x1="8" y1="20" x2="16" y2="20"/>
+  </svg>
+  <div class="quote">"The fellowship is built upon trust that what is shared in ALL the circles is to be held in the strictest of confidence."</div>
+  <div class="r"></div>
+  <div class="k">UU Men's Fellowship</div>
+  <div class="k2">First Unitarian Universalist Church of San Diego<br>Hillcrest Campus · San Diego, CA</div>
+  <div class="note">All men welcome. No church membership required.<br>firstuusandiego.org · 2026</div>
+  <div class="note" style="margin-top:10pt;">This is the print-friendly, ink-saving edition. For the full-color version, visit anotterbryan.github.io/uumf/handbook.html</div>
+</div>
+
+<script src="assets/js/chants-data.js"></script>
+<script src="assets/js/songs-data.js"></script>
+<script src="assets/js/poems-data.js"></script>
+<script>
+const cb = document.getElementById('chantsBooklet');
+if (cb && typeof chants !== 'undefined') {
+  chants.forEach(c => {
+    const d = document.createElement('div');
+    d.className = 'chant-box';
+    d.innerHTML = `<div class="ch-num">Chant ${String(c.num).padStart(2,'0')}</div><div class="ch-title">${c.title}</div><div class="ch-lyrics">${c.lyrics}</div>${c.note ? `<div class="ch-note">${c.note}</div>` : ''}`;
+    cb.appendChild(d);
+  });
+}
+const sb = document.getElementById('songsBooklet');
+if (sb && typeof songs !== 'undefined') {
+  songs.forEach(s => {
+    const d = document.createElement('div');
+    d.className = 'song-item';
+    const stanzaHtml = s.stanzas.map(st => {
+      const lines = st.split('\n');
+      const isLabel = lines[0].match(/^(Verse \d+:|En Español:)/i);
+      if (isLabel) return `<div class="s-stanza"><em>${lines[0]}</em><br>${lines.slice(1).join('<br>')}</div>`;
+      return `<div class="s-stanza">${lines.join('<br>')}</div>`;
+    }).join('');
+    d.innerHTML = `<div class="s-hymn">${s.hymnNum}</div><div class="s-title">${s.title}</div><div class="s-author">${s.author}</div>${stanzaHtml}${s.note ? `<div class="s-note">${s.note}</div>` : ''}`;
+    sb.appendChild(d);
+  });
+}
+const pb = document.getElementById('poemsBooklet');
+if (pb && typeof poems !== 'undefined') {
+  const subh = document.createElement('div');
+  subh.className = 'p-subhead';
+  subh.innerHTML = `<span class="lbl">Transcending Mystery and Wonder</span><em>The Celebration of Life</em>`;
+  poems.filter(p => p.active !== false).forEach((p, i) => {
+    if (i === 1) pb.appendChild(subh);
+    const d = document.createElement('div');
+    d.className = 'poem-item';
+    const authorLine = [p.author, p.context].filter(Boolean).join(' · ');
+    d.innerHTML = `<div class="p-title">${p.title}</div><div class="p-author">${authorLine}</div><div class="p-text">${p.text}</div>`;
+    pb.appendChild(d);
+  });
+}
+</script>
+</body>
+</html>
