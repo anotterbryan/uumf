@@ -1703,6 +1703,9 @@ html[data-theme="bw"] *, html[data-theme="bw"] *::before, html[data-theme="bw"] 
 }
 html[data-theme="bw"] img, html[data-theme="bw"] video { filter: grayscale(100%) contrast(1.05); }
 html[data-theme="bw"] a { text-decoration: underline; }
+/* Kill the decorative grain texture's ::before layer — forcing it to a solid
+   background turns its subtle noise into an opaque white veil over the whole page */
+html[data-theme="bw"] body::before, html[data-theme="minimal"] body::before { opacity: 0 !important; }
 
 html[data-theme="minimal"] *, html[data-theme="minimal"] *::before, html[data-theme="minimal"] *::after {
   background: #fff !important;
