@@ -1701,11 +1701,30 @@ html[data-theme="bw"] *, html[data-theme="bw"] *::before, html[data-theme="bw"] 
   box-shadow: none !important;
   text-shadow: none !important;
 }
-html[data-theme="bw"] img, html[data-theme="bw"] video { filter: grayscale(100%) contrast(1.05); }
+html[data-theme="bw"] img, html[data-theme="bw"] video { filter: grayscale(100%) contrast(1.05) !important; }
 html[data-theme="bw"] a { text-decoration: underline; }
 /* Kill the decorative grain texture's ::before layer — forcing it to a solid
    background turns its subtle noise into an opaque white veil over the whole page */
 html[data-theme="bw"] body::before, html[data-theme="minimal"] body::before { opacity: 0 !important; }
+
+/* The chalice/flame graphic uses mix-blend-mode:screen to glow against the
+   hero's dark background — but screen-blending anything against a forced
+   white background always resolves to solid white, which made the whole
+   chalice + flame silently disappear in these two modes. Also pause its
+   continuous flicker animations here: they're expensive to repaint at the
+   same moment every color/background on the page is being recalculated,
+   which could stutter visibly on slower phones. */
+html[data-theme="bw"] .hero-flame, html[data-theme="minimal"] .hero-flame {
+  mix-blend-mode: normal;
+  animation-play-state: paused;
+  opacity: 0.5;
+  z-index: -1;
+}
+html[data-theme="bw"] .hero-flame { filter: grayscale(100%); }
+html[data-theme="bw"] .hero-flame::before, html[data-theme="minimal"] .hero-flame::before,
+html[data-theme="bw"] .hero-flame .flame, html[data-theme="minimal"] .hero-flame .flame {
+  animation-play-state: paused;
+}
 
 html[data-theme="minimal"] *, html[data-theme="minimal"] *::before, html[data-theme="minimal"] *::after {
   background: #fff !important;
@@ -1714,7 +1733,7 @@ html[data-theme="minimal"] *, html[data-theme="minimal"] *::before, html[data-th
   box-shadow: none !important;
   text-shadow: none !important;
 }
-html[data-theme="minimal"] img, html[data-theme="minimal"] video { filter: grayscale(55%) contrast(1.05); }
+html[data-theme="minimal"] img, html[data-theme="minimal"] video { filter: grayscale(55%) contrast(1.05) !important; }
 html[data-theme="minimal"] a,
 html[data-theme="minimal"] em,
 html[data-theme="minimal"] .section-label,
