@@ -1731,12 +1731,23 @@ html[data-theme="minimal"] .theme-toggle, html[data-theme="minimal"] .theme-togg
 .theme-toggle {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  margin-left: 20px;
-  padding: 3px;
+  gap: 6px;
+  margin-left: 16px;
+  padding: 4px 10px 4px 4px;
   border-radius: 20px;
   background: rgba(245,236,215,0.08);
-  border: 1px solid rgba(245,236,215,0.2);
+  border: 1px solid rgba(245,236,215,0.25);
+  flex-shrink: 0;
+}
+.theme-toggle-label {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--parch);
+  opacity: 0.55;
+  padding-left: 6px;
+  white-space: nowrap;
 }
 .theme-toggle button {
   width: 26px;
@@ -1750,11 +1761,16 @@ html[data-theme="minimal"] .theme-toggle, html[data-theme="minimal"] .theme-togg
   display: flex;
   align-items: center;
   justify-content: center;
-  opacity: 0.55;
+  opacity: 0.6;
   transition: opacity 0.2s, background 0.2s;
 }
 .theme-toggle button:hover { opacity: 1; }
 .theme-toggle button.active { opacity: 1; background: var(--burnt); }
 @media (max-width: 768px) {
-  .theme-toggle { margin: 16px 0 0; }
+  .theme-toggle { margin-left: auto; margin-right: 10px; padding: 3px 7px 3px 3px; gap: 3px; }
+  .theme-toggle-label { display: none; }
+  .theme-toggle button { width: 24px; height: 24px; font-size: 0.72rem; }
+}
+@media (max-width: 420px) {
+  .theme-toggle { margin-right: 6px; }
 }
