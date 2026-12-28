@@ -1631,14 +1631,14 @@ footer .footer-links a:hover { color: var(--gold); }
    text facts beside it, so a printed handout doesn't burn a full page
    of color ink. The .print-btn link (see .flyer-card) triggers this
    same view on screen via window.print(). */
-.no-print { display: none !important; }
-
 @media print {
+  .no-print { display: none !important; }
+
   * { background: #fff !important; color: #000 !important; box-shadow: none !important; text-shadow: none !important; }
   a { color: #000 !important; text-decoration: underline; }
 
   nav, .sub-nav, footer, .hero-bg, .hero-ring, .hero-flame,
-  .nav-toggle, .no-print, .reveal { opacity: 1 !important; transform: none !important; }
+  .nav-toggle, .reveal { opacity: 1 !important; transform: none !important; }
 
   nav, .sub-nav, footer, .nav-toggle { display: none !important; }
 
@@ -1865,3 +1865,64 @@ html[data-theme="bw"] .highlight-card, html[data-theme="minimal"] .highlight-car
   .highlight-grid { grid-template-columns: 1fr; }
   .highlight-card { min-height: 220px; }
 }
+
+/* ── ADD TO CALENDAR ── */
+.add-to-cal {
+  position: relative;
+  display: inline-block;
+  margin-top: 12px;
+}
+.add-to-cal summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--burnt);
+  border: 1.5px solid var(--burnt);
+  border-radius: 20px;
+  padding: 7px 16px;
+  transition: background 0.2s, color 0.2s;
+  user-select: none;
+}
+.add-to-cal summary::-webkit-details-marker,
+.add-to-cal summary::marker { display: none; content: ''; }
+.add-to-cal summary:hover,
+.add-to-cal[open] summary { background: var(--burnt); color: #fff; }
+.add-to-cal-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 30;
+  background: white;
+  border: 1px solid var(--parch-dk);
+  border-radius: 10px;
+  box-shadow: 0 14px 34px rgba(26,15,5,0.2);
+  padding: 6px;
+  min-width: 210px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.add-to-cal-menu a, .add-to-cal-menu button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border-radius: 7px;
+  font-family: 'Crimson Pro', Georgia, serif;
+  font-size: 0.92rem;
+  color: var(--ink);
+  text-decoration: none;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.add-to-cal-menu a:hover, .add-to-cal-menu button:hover { background: var(--smoke); }
+/* On dark sections, keep the closed-state pill legible against var(--ink) */
+.add-to-cal.on-dark summary { color: var(--gold-lt); border-color: var(--gold-lt); }
+.add-to-cal.on-dark summary:hover, .add-to-cal.on-dark[open] summary { background: var(--gold-lt); color: var(--ink); }

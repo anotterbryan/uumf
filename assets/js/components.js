@@ -7,10 +7,13 @@
 // or (for Renewal weekends, which don't land on a Fourth Monday) can be
 // surfaced on its own when it's the nearest upcoming thing.
 // date: 'YYYY-MM-DD' of the occasion itself.
+// startTime/endTime (optional, 'HH:MM' 24h local): the real schedule for the
+// Add to Calendar event. Defaults to 18:00–21:00 (the standard Fourth Monday
+// potluck + discussion window) when left out.
 const UUMF_SPECIAL_OCCASIONS = [
   { date: '2026-02-23', icon: '🍽️', label: 'Annual Banquet',     detail: 'Catered banquet replaces the regular potluck — Hillcrest Campus' },
-  { date: '2026-04-17', icon: '🌲', label: 'Spring Renewal Weekend', detail: 'Fri Apr 17 – Sun Apr 19 · Camp de Benneville Pines, Angelus Oak, CA', endDate: '2026-04-19', standalone: true },
-  { date: '2026-12-28', icon: '🪵', label: 'Yule Log Ceremony',  detail: 'A seasonal tradition of reflection and release — Hillcrest Campus' },
+  { date: '2026-04-17', icon: '🌲', label: 'Spring Renewal Weekend', detail: 'Fri Apr 17 – Sun Apr 19 · Camp de Benneville Pines, Angelus Oak, CA', endDate: '2026-04-19', standalone: true, startTime: '18:00', endTime: '12:00' },
+  { date: '2026-12-28', icon: '🪵', label: 'Yule Log Ceremony',  detail: 'A seasonal tradition of reflection and release — Hillcrest Campus', startTime: '17:30', endTime: '20:30' },
 ];
 
 function uumfDateOnly(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
@@ -88,7 +91,173 @@ document.addEventListener('DOMContentLoaded', () => {
     const card = dateEl.closest('.next-gathering');
     if (card) card.classList.add('is-today');
   }
+
+  // Drop an "Add to Calendar" button in next to the date, built from the
+  // same computed event — so it's always the right date, with no manual
+  // upkeep as months and special occasions roll by.
+  const calSlot = document.querySelector('.next-gathering-cal-slot');
+  if (calSlot) {
+    // nextGathering() only gives us display strings, so recompute the
+    // concrete start/end here the same way it derived the date itself.
+    const today = uumfDateOnly(new Date());
+    let y = today.getFullYear(), m = today.getMonth();
+    const getFourthMonday = (y, m) => { const first = new Date(y, m, 1); const firstMon = 1 + (8 - first.getDay()) % 7; return new Date(y, m, firstMon + 21); };
+    let fourth = getFourthMonday(y, m);
+    if (fourth < today) { m++; if (m > 11) { m = 0; y++; } fourth = getFourthMonday(y, m); }
+    const fourthISO = fourth.toISOString().slice(0,10);
+    const sameDaySpecial = UUMF_SPECIAL_OCCASIONS.find(o => o.date === fourthISO && !o.standalone);
+    const standalone = UUMF_SPECIAL_OCCASIONS
+      .filter(o => o.standalone)
+      .map(o => ({ ...o, start: uumfParseISO(o.date), end: uumfParseISO(o.endDate || o.date) }))
+      .find(o => o.end >= today && o.start <= fourth);
+
+    const pad = n => String(n).padStart(2,'0');
+    const iso = (d, hm) => { const [h,mi] = hm.split(':').map(Number); return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${pad(h)}:${pad(mi)}`; };
+    let start, end;
+    if (standalone && standalone.start <= fourth) {
+      start = iso(standalone.start, standalone.startTime || '18:00');
+      end   = iso(standalone.end, standalone.endTime || '12:00');
+    } else if (sameDaySpecial) {
+      start = iso(fourth, sameDaySpecial.startTime || '18:00');
+      end   = iso(fourth, sameDaySpecial.endTime || '21:00');
+    } else {
+      start = iso(fourth, '18:00');
+      end   = iso(fourth, '21:00');
+    }
+    calSlot.appendChild(uumfBuildAddToCalendar({
+      title: g.label,
+      description: g.detail,
+      location: 'Common Room, Hillcrest Campus, First Unitarian Universalist Church of San Diego, 4190 Front St, San Diego, CA 92103',
+      start, end,
+    }));
+  }
 });
+
+// ── ADD TO CALENDAR ──
+// Builds a <details> dropdown with a Google Calendar link and a downloadable
+// .ics (works for Apple Calendar / Outlook). No external libraries — just a
+// client-side ICS file and a prefilled Google Calendar URL.
+function uumfPad2(n) { return String(n).padStart(2, '0'); }
+
+function uumfICSStamp(dateStr) {
+  // dateStr: 'YYYY-MM-DDTHH:MM' in local time (floating time — correct for
+  // a single-city event like ours, no timezone conversion needed).
+  const [datePart, timePart] = dateStr.split('T');
+  return datePart.replace(/-/g, '') + 'T' + timePart.replace(':', '') + '00';
+}
+
+function uumfBuildICS({ title, description, location, start, end }) {
+  const esc = s => String(s || '').replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+  const uid = 'uumf-' + Math.random().toString(36).slice(2) + '-' + Date.now() + '@anotterbryan.github.io';
+  return [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//UUMF//Website//EN', 'CALSCALE:GREGORIAN',
+    'BEGIN:VEVENT',
+    'UID:' + uid,
+    'DTSTAMP:' + stamp,
+    'DTSTART:' + uumfICSStamp(start),
+    'DTEND:' + uumfICSStamp(end),
+    'SUMMARY:' + esc(title),
+    'DESCRIPTION:' + esc(description),
+    'LOCATION:' + esc(location),
+    'END:VEVENT', 'END:VCALENDAR',
+  ].join('\r\n');
+}
+
+function uumfGoogleCalURL({ title, description, location, start, end }) {
+  const fmt = s => uumfICSStamp(s);
+  const params = new URLSearchParams({
+    action: 'TEMPLATE',
+    text: title || '',
+    dates: fmt(start) + '/' + fmt(end),
+    details: description || '',
+    location: location || '',
+  });
+  return 'https://calendar.google.com/calendar/render?' + params.toString();
+}
+
+function uumfDownloadICS(event) {
+  const ics = uumfBuildICS(event);
+  const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = (event.title || 'event').replace(/[^a-z0-9]+/gi, '-').toLowerCase() + '.ics';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+// Builds a ready-to-insert <details class="add-to-cal"> element for one event.
+function uumfBuildAddToCalendar(event) {
+  const details = document.createElement('details');
+  details.className = 'add-to-cal no-print';
+  const summary = document.createElement('summary');
+  summary.textContent = '+ Add to Calendar';
+  const menu = document.createElement('div');
+  menu.className = 'add-to-cal-menu';
+
+  const gLink = document.createElement('a');
+  gLink.href = uumfGoogleCalURL(event);
+  gLink.target = '_blank';
+  gLink.rel = 'noopener';
+  gLink.textContent = 'Google Calendar';
+
+  const iBtn = document.createElement('button');
+  iBtn.type = 'button';
+  iBtn.textContent = 'Apple / Outlook (.ics)';
+  iBtn.addEventListener('click', () => { uumfDownloadICS(event); details.open = false; });
+
+  menu.appendChild(gLink);
+  menu.appendChild(iBtn);
+  details.appendChild(summary);
+  details.appendChild(menu);
+
+  // Close if a click lands outside this dropdown
+  document.addEventListener('click', (e) => {
+    if (details.open && !details.contains(e.target)) details.open = false;
+  });
+
+  return details;
+}
+
+// Wires up any Add-to-Calendar buttons declared directly in HTML via
+// data-* attributes: <details class="add-to-cal" data-title="…"
+// data-description="…" data-location="…" data-start="YYYY-MM-DDTHH:MM"
+// data-end="YYYY-MM-DDTHH:MM"><summary>+ Add to Calendar</summary></details>
+function initStaticAddToCalendar() {
+  document.querySelectorAll('.add-to-cal[data-start]').forEach(el => {
+    const event = {
+      title: el.dataset.title,
+      description: el.dataset.description,
+      location: el.dataset.location,
+      start: el.dataset.start,
+      end: el.dataset.end,
+    };
+    const menu = document.createElement('div');
+    menu.className = 'add-to-cal-menu';
+
+    const gLink = document.createElement('a');
+    gLink.href = uumfGoogleCalURL(event);
+    gLink.target = '_blank';
+    gLink.rel = 'noopener';
+    gLink.textContent = 'Google Calendar';
+
+    const iBtn = document.createElement('button');
+    iBtn.type = 'button';
+    iBtn.textContent = 'Apple / Outlook (.ics)';
+    iBtn.addEventListener('click', () => { uumfDownloadICS(event); el.open = false; });
+
+    menu.appendChild(gLink);
+    menu.appendChild(iBtn);
+    el.appendChild(menu);
+
+    document.addEventListener('click', (e) => {
+      if (el.open && !el.contains(e.target)) el.open = false;
+    });
+  });
+}
 
 // ── DISPLAY MODE (Color / Minimal / B&W) ──
 // Applied as early as possible via an inline script in each page's <head>
@@ -193,4 +362,5 @@ function loadPartials(navPath, footerPath) {
 // ── AUTO-INIT ──
 document.addEventListener('DOMContentLoaded', () => {
   initScrollReveal();
+  initStaticAddToCalendar();
 });
