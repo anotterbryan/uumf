@@ -13,7 +13,7 @@
 const UUMF_SPECIAL_OCCASIONS = [
   { date: '2026-02-23', icon: '🍽️', label: 'Annual Banquet',     detail: 'Catered banquet replaces the regular potluck — Hillcrest Campus' },
   { date: '2026-04-17', icon: '🌲', label: 'Spring Renewal Weekend', detail: 'Fri Apr 17 – Sun Apr 19 · Camp de Benneville Pines, Angelus Oak, CA', endDate: '2026-04-19', standalone: true, startTime: '18:00', endTime: '12:00', flyer: 'assets/archive/renewals/Spring_2026_Renewal_Flyer.pdf' },
-  { date: '2026-12-28', icon: '🪵', label: 'Yule Log Ceremony',  detail: 'A seasonal tradition of reflection and release — Hillcrest Campus', startTime: '17:30', endTime: '20:30', flyer: 'assets/yule-log-flyer-2026.pdf' },
+  { date: '2026-12-28', icon: '🪵', label: 'Yule Log Ceremony',  detail: 'A seasonal tradition of reflection and release — Hillcrest Campus', startTime: '17:30', endTime: '20:30', flyer: 'assets/images/yule-log-flyer-2026.jpg' },
 ];
 
 function uumfDateOnly(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
@@ -98,7 +98,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (g.flyer) { linkEl.target = '_blank'; linkEl.rel = 'noopener'; } else { linkEl.removeAttribute('target'); }
     linkEl.setAttribute('aria-label', (g.flyer ? 'Open the flyer: ' : 'See the full calendar: ') + g.label + ', ' + g.dateLine);
     const hint = linkEl.querySelector('.next-gathering-hint');
-    if (hint) hint.textContent = g.flyer ? 'Open the flyer (PDF)' : 'See the full calendar';
+    if (hint) hint.textContent = g.flyer ? (/\.pdf$/i.test(g.flyer) ? 'Open the flyer (PDF)' : 'Open the flyer') : 'See the full calendar';
   }
   if (g.isToday) {
     const card = dateEl.closest('.next-gathering');
