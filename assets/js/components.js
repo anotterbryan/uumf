@@ -68,7 +68,7 @@ function nextGathering() {
   return {
     label: sameDaySpecial ? sameDaySpecial.label : 'Fourth Monday Gathering',
     dateLine: isToday ? 'Tonight' : `Monday, ${fmt(fourth)}`,
-    detail: sameDaySpecial ? sameDaySpecial.detail : 'Potluck 6pm · Discussion 7–9pm · Hillcrest Campus, Common Room',
+    detail: sameDaySpecial ? sameDaySpecial.detail : 'Potluck at 6pm, discussion 7 to 9pm, Hillcrest Campus Common Room',
     icon: sameDaySpecial ? sameDaySpecial.icon : null,
     isToday,
   };
@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', () => {
   dateEl.textContent = g.dateLine;
   if (detailEl) detailEl.textContent = g.detail;
   if (labelEl) {
-    labelEl.textContent = (g.icon ? g.icon + ' ' : '') + g.label;
+    labelEl.textContent = (g.icon && !document.body.classList.contains('uu') ? g.icon + ' ' : '') + g.label;
   }
   if (g.isToday) {
     const card = dateEl.closest('.next-gathering');
@@ -130,6 +130,7 @@ document.addEventListener('DOMContentLoaded', () => {
       location: 'Common Room, Hillcrest Campus, First Unitarian Universalist Church of San Diego, 4190 Front St, San Diego, CA 92103',
       start, end,
     }));
+    calSlot.appendChild(uumfBuildScheduleButton());
   }
 });
 
@@ -259,6 +260,73 @@ function initStaticAddToCalendar() {
   });
 }
 
+// ── ADD THE WHOLE SCHEDULE ──
+// One button that adds every Fourth Monday going forward (as a repeating
+// event) plus each upcoming special occasion from UUMF_SPECIAL_OCCASIONS.
+// Nothing to maintain: new dates added to that list appear automatically.
+const UUMF_LOCATION = 'Common Room, Hillcrest Campus, First Unitarian Universalist Church of San Diego, 4190 Front St, San Diego, CA 92103';
+const UUMF_REGULAR_DETAIL = 'Potluck at 6pm, check-in and discussion 7 to 9pm. Most meetings are also on Zoom.';
+
+function uumfFourthMonday(y, m) { const first = new Date(y, m, 1); return new Date(y, m, 1 + (8 - first.getDay()) % 7 + 21); }
+function uumfNextFourthMonday() {
+  const today = uumfDateOnly(new Date());
+  let y = today.getFullYear(), m = today.getMonth(), d = uumfFourthMonday(y, m);
+  if (d < today) { m++; if (m > 11) { m = 0; y++; } d = uumfFourthMonday(y, m); }
+  return d;
+}
+function uumfLocalISO(d, hm) { const [h, mi] = hm.split(':').map(Number); return d.getFullYear() + '-' + uumfPad2(d.getMonth() + 1) + '-' + uumfPad2(d.getDate()) + 'T' + uumfPad2(h) + ':' + uumfPad2(mi); }
+
+function uumfBuildScheduleICS() {
+  const esc = t => String(t || '').replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
+  const stamp = new Date().toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
+  const today = uumfDateOnly(new Date());
+  const upcoming = UUMF_SPECIAL_OCCASIONS.filter(o => uumfParseISO(o.endDate || o.date) >= today);
+  const sameDay = upcoming.filter(o => !o.standalone);
+  // The series must not start on a day that is excluded, so begin at the first
+  // Fourth Monday that isn't replaced by a special occasion.
+  let first = uumfNextFourthMonday();
+  while (sameDay.some(o => o.date === uumfLocalISO(first, '00:00').slice(0, 10))) first = uumfFourthMonday(first.getFullYear() + (first.getMonth() === 11 ? 1 : 0), (first.getMonth() + 1) % 12);
+  const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//UUMF//Website//EN', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:UU Men\u2019s Fellowship'];
+  const ev = (uid, title, detail, start, end, extra) => lines.push('BEGIN:VEVENT', 'UID:' + uid + '@anotterbryan.github.io', 'DTSTAMP:' + stamp,
+    'DTSTART:' + uumfICSStamp(start), 'DTEND:' + uumfICSStamp(end), ...(extra || []), 'SUMMARY:' + esc(title), 'DESCRIPTION:' + esc(detail), 'LOCATION:' + esc(UUMF_LOCATION), 'END:VEVENT');
+  // Repeating series: every Fourth Monday, minus days a special occasion replaces it
+  const ex = sameDay.map(o => 'EXDATE:' + uumfICSStamp(o.date + 'T18:00'));
+  ev('uumf-fourth-monday', 'UUMF Fourth Monday Gathering', UUMF_REGULAR_DETAIL, uumfLocalISO(first, '18:00'), uumfLocalISO(first, '21:00'), ['RRULE:FREQ=MONTHLY;BYDAY=4MO', ...ex]);
+  upcoming.forEach(o => {
+    const s = uumfParseISO(o.date), e = uumfParseISO(o.endDate || o.date);
+    ev('uumf-' + o.date, o.label, o.detail, uumfLocalISO(s, o.startTime || '18:00'), uumfLocalISO(e, o.endTime || (o.standalone ? '12:00' : '21:00')));
+  });
+  lines.push('END:VCALENDAR');
+  return lines.join('\r\n');
+}
+
+function uumfBuildScheduleButton() {
+  const first = uumfNextFourthMonday();
+  const details = document.createElement('details');
+  details.className = 'add-to-cal add-schedule no-print';
+  const summary = document.createElement('summary');
+  summary.textContent = '+ Add the whole schedule';
+  const menu = document.createElement('div');
+  menu.className = 'add-to-cal-menu';
+  const g = document.createElement('a');
+  g.target = '_blank'; g.rel = 'noopener';
+  g.textContent = 'Google Calendar (every Fourth Monday)';
+  g.href = uumfGoogleCalURL({ title: 'UUMF Fourth Monday Gathering', description: UUMF_REGULAR_DETAIL, location: UUMF_LOCATION, start: uumfLocalISO(first, '18:00'), end: uumfLocalISO(first, '21:00') })
+    + '&recur=' + encodeURIComponent('RRULE:FREQ=MONTHLY;BYDAY=4MO') + '&ctz=America%2FLos_Angeles';
+  const b = document.createElement('button');
+  b.type = 'button';
+  b.textContent = 'Apple / Outlook (.ics, with special dates)';
+  b.addEventListener('click', () => {
+    const url = URL.createObjectURL(new Blob([uumfBuildScheduleICS()], { type: 'text/calendar;charset=utf-8' }));
+    const a = document.createElement('a'); a.href = url; a.download = 'uumf-schedule.ics';
+    document.body.appendChild(a); a.click(); document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 2000); details.open = false;
+  });
+  menu.append(g, b); details.append(summary, menu);
+  document.addEventListener('click', e => { if (details.open && !details.contains(e.target)) details.open = false; });
+  return details;
+}
+
 // ── DISPLAY MODE (Color / Minimal / B&W) ──
 // Applied as early as possible via an inline script in each page's <head>
 // (see UUMF_APPLY_THEME below) to avoid a flash of the wrong theme; this
@@ -291,9 +359,9 @@ function initNav() {
   const toggle = document.getElementById('navToggle');
   const links  = document.getElementById('navLinks');
   initThemeToggle();
-  if (!toggle || !links) return;
+  if (!links) return;
 
-  toggle.addEventListener('click', () => links.classList.toggle('open'));
+  if (toggle) toggle.addEventListener('click', () => links.classList.toggle('open'));
 
   links.querySelectorAll('a').forEach(a => {
     // Close mobile nav on link click

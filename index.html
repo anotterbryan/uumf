@@ -11,248 +11,114 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<meta name="theme-color" content="#1a0f05">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="UU Men's Fellowship">
 <meta property="og:description" content="UU Men's Fellowship — a brotherhood rooted in compassion, integrity, responsibility, and balance. First Unitarian Universalist Church of San Diego.">
 <meta property="og:image" content="https://anotterbryan.github.io/uumf/assets/images/uumf-logo.png">
 <meta property="og:url" content="https://anotterbryan.github.io/uumf/">
-<title>UU Men's Fellowship</title>
+<title>UU Men’s Fellowship</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/uu-tokens.css?v=ui1">
+<link rel="stylesheet" href="assets/css/uu-base.css?v=ui1">
+<link rel="stylesheet" href="assets/css/uu-system.css?v=ui1">
 </head>
-<body>
+<body class="uu">
 
 <div id="nav-placeholder"></div>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-bg"></div>
-  <div class="hero-ring"></div>
-  <div class="hero-content">
-    <!-- ============================================================
-         EDIT: HERO TEXT
-         Update the tagline, mission paragraph, or button labels below.
-         ============================================================ -->
-    <img src="assets/images/uumf-logo.png" alt="UUMF Logo" width="140" height="140" style="height:140px; width:140px; border-radius:50%; margin-bottom:24px; opacity:0; animation:fadeUp 0.8s 0.1s forwards; filter:drop-shadow(0 0 24px rgba(196,149,42,0.4));">
-    <div class="hero-eyebrow">First Unitarian Universalist Church of San Diego</div>
-    <div class="hero-title-wrap">
-      <!-- EDIT: HERO FLAME — decorative chalice flame, anchored to the title text itself so it can't drift on tall/mobile layouts. -->
-      <div class="hero-flame" aria-hidden="true">
-        <svg class="hero-flame-svg" viewBox="0 0 200 200">
-          <path class="chalice-bowl" d="M50,84 C50,118 71,134 100,134 C129,134 150,118 150,84" />
-          <line class="chalice-stem" x1="100" y1="134" x2="100" y2="168" />
-          <line class="chalice-base" x1="80" y1="168" x2="120" y2="168" />
-          <g class="flame-layer flame-outer">
-            <path class="flame" d="M100,84 C70,70 65,40 85,20 C90,15 95,20 92,28 C100,15 115,25 112,45 C130,60 125,80 100,84 Z" />
-          </g>
-          <g class="flame-layer flame-mid">
-            <path class="flame" d="M100,84 C70,70 65,40 85,20 C90,15 95,20 92,28 C100,15 115,25 112,45 C130,60 125,80 100,84 Z" />
-          </g>
-          <g class="flame-layer flame-inner">
-            <path class="flame" d="M100,84 C70,70 65,40 85,20 C90,15 95,20 92,28 C100,15 115,25 112,45 C130,60 125,80 100,84 Z" />
-          </g>
-        </svg>
-      </div>
-      <h1 class="hero-title">UU Men's<br><em>Fellowship</em></h1>
-    </div>
-    <p class="hero-subtitle">A brotherhood rooted in compassion, integrity, responsibility &amp; balance</p>
-    <p class="hero-mission">We are men deepening who we are — as brothers, sons, fathers, grandfathers, husbands, and partners. A caring, intentionally diverse brotherhood committed to social justice and personal growth.</p>
-    <div class="hero-cta">
-      <a href="gatherings.html" class="btn-primary">Join a Gathering</a>
-      <a href="connecting.html" class="btn-secondary">How to Connect</a>
-    </div>
-  </div>
-</section>
-
-<!-- NEXT GATHERING CALLOUT -->
-<section style="background:var(--smoke); padding:60px 24px;">
-  <div class="container">
-    <!-- ============================================================
-         EDIT: NEXT GATHERING — this now fills itself in automatically
-         (see assets/js/components.js → nextGathering()). It finds the
-         next Fourth Monday, flags it "Tonight" if that's today, and
-         swaps in a special occasion's name/detail (Banquet, Yule Log,
-         a Renewal weekend) when one applies. To add a new special date,
-         edit the UUMF_SPECIAL_OCCASIONS list at the top of components.js
-         — nothing here needs to change.
-         ============================================================ -->
-    <div class="next-gathering reveal">
-      <div>
-        <div class="next-gathering-label">Next Gathering</div>
-        <div class="next-gathering-date">—</div>
-        <div class="next-gathering-detail">Potluck 6pm · Discussion 7–9pm · Hillcrest Campus, Common Room</div>
-        <!-- Filled in automatically by components.js with an Add to Calendar
-             button for whatever nextGathering() computes — no manual upkeep. -->
-        <div class="next-gathering-cal-slot" style="margin-top:4px;"></div>
-      </div>
-      <a href="gatherings.html" class="btn-secondary" style="flex-shrink:0;">Full Calendar →</a>
-    </div>
-  </div>
-</section>
-
-<!-- VISUAL HIGHLIGHTS: recent & upcoming gatherings -->
+<main>
 <!-- ============================================================
-     EDIT: to swap or add a highlight card, change the href, img
-     src, label, and title below. Keep images under ~250KB. The
-     .highlight-card / .highlight-grid styles live in styles.css.
+     EDIT: HERO. Change the headline, sentence, buttons or photo here.
      ============================================================ -->
-<section style="background:var(--parch); padding:80px 24px 20px;">
+<section class="hero">
+  <img src="assets/images/spring-renewal-crop.jpg" alt="Men of the fellowship gathered for a group photo at a Renewal weekend" width="1146" height="568">
   <div class="container">
-    <div class="reveal" style="margin-bottom:36px;">
-      <span class="section-label">Happening Now</span>
-      <h2 class="section-title">Recent &amp; <em>Upcoming</em></h2>
-      <div class="gold-rule"></div>
-    </div>
-    <div class="highlight-grid reveal">
-      <a href="gatherings.html" class="highlight-card" aria-label="Yule Log Celebration — see details on the Gatherings page">
-        <img src="assets/images/yule-log-flyer-2026.jpg" alt="UUMF Yule Log Celebration flyer" loading="lazy">
-        <div class="highlight-card-caption">
-          <span class="highlight-card-label">Upcoming</span>
-          <div class="highlight-card-title">Yule Log Celebration</div>
-        </div>
-      </a>
-      <a href="renewals.html" class="highlight-card" aria-label="Spring Renewal 2026 — see details on the Renewals page">
-        <img src="assets/images/spring-renewal-2026-photo.jpg" alt="Men of the fellowship gathered for a group photo at a past Renewal weekend" loading="lazy">
-        <div class="highlight-card-caption">
-          <span class="highlight-card-label">Spring Renewal · April 17–19</span>
-          <div class="highlight-card-title">Strength for the Journey</div>
-        </div>
-      </a>
+    <h1>A brotherhood rooted in compassion</h1>
+    <p class="lead">Men deepening who they are, together, in San Diego.</p>
+    <div class="acts">
+      <a class="btn btn--primary" href="gatherings.html">Join a gathering</a>
+      <a class="btn" href="connecting.html">How to connect</a>
     </div>
   </div>
 </section>
 
-<!-- ABOUT TEASER -->
-<section style="background:var(--parch); padding:60px 24px 100px;">
+<!-- ============================================================
+     EDIT: NEXT GATHERING. Fills itself in automatically (see
+     assets/js/components.js: nextGathering() and the
+     UUMF_SPECIAL_OCCASIONS list at the top). The two calendar buttons
+     (this event, and the whole schedule) are added by components.js too.
+     ============================================================ -->
+<section class="cream" aria-label="Next gathering">
+  <div class="container next-gathering">
+    <div>
+      <p class="next-gathering-label">Next gathering</p>
+      <div class="figure next-gathering-date">Fourth Monday</div>
+      <p class="next-gathering-detail">Potluck at 6pm, discussion 7 to 9pm, Hillcrest Campus Common Room</p>
+      <div class="next-gathering-cal-slot"></div>
+    </div>
+    <div class="acts"><a class="btn btn--primary" href="gatherings.html">Full calendar</a></div>
+  </div>
+</section>
+
+<!-- ENTRIES: swipe, drag or use the arrows. To add one, copy a tk-card line. -->
+<section class="band" data-track aria-label="The fellowship, in seven entries">
+  <div class="container head">
+    <div><h2>The fellowship, entry by entry</h2><p class="sub">Swipe, drag or use the arrows.</p></div>
+    <div class="pair"><button class="btn" data-prev aria-label="Previous entry">Back</button><button class="btn btn--primary" data-next aria-label="Next entry">Next</button></div>
+  </div>
+  <div class="tk">
+    <div class="tk-rail" tabindex="0" aria-label="Entries. Left and right arrows scroll.">
+      <a class="tk-card" href="gatherings.html"><div><span class="when">Every fourth Monday</span><b>Monthly meetings</b><p>Potluck dinner, check-in circle, and discussion. The heartbeat of the fellowship, open to all men.</p></div><span class="go">See the gatherings</span></a>
+      <a class="tk-card" href="renewals.html"><div><span class="when">Each fall and spring</span><b>Renewal weekends</b><p>Three-day mountain retreats. Life-changing for many men, and newcomers are especially welcome.</p></div><span class="go">See the renewals</span></a>
+      <a class="tk-card" href="focus-groups.html"><div><span class="when">Meeting regularly</span><b>Focus groups</b><p>Small, ongoing groups of 5 to 8 men, where the deepest work of the fellowship happens.</p></div><span class="go">Find a group</span></a>
+      <a class="tk-card" href="handbook.html"><div><span class="when">15 chants, 7 songs</span><b>The handbook</b><p>Poems, traditions, and the agreements that hold our circle. The living guide to fellowship life.</p></div><span class="go">Open the handbook</span></a>
+      <a class="tk-card" href="connecting.html"><div><span class="when">Start here if you are new</span><b>Connect and join</b><p>How to join, the FAQ, the Reciprocity Ring, and how to reach Steering Committee members.</p></div><span class="go">How to connect</span></a>
+      <a class="tk-card" href="about.html"><div><span class="when">Mission and values</span><b>About us</b><p>Who we are, what we believe, and who leads the fellowship.</p></div><span class="go">Meet the fellowship</span></a>
+      <a class="tk-card" href="history.html"><div><span class="when">A story still being written</span><b>Our history</b><p>How this fellowship began and what has sustained it across the years.</p></div><span class="go">Read the history</span></a>
+    </div>
+    <div class="prog"><div class="track"><div data-bar></div></div><span data-count>1 of 7</span></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     EDIT: RECENT AND UPCOMING. Swap a photo, link or caption below.
+     Keep images under ~250KB.
+     ============================================================ -->
+<section class="band band--tint">
   <div class="container">
-    <div class="about-grid">
-      <div class="reveal">
-        <span class="section-label">Who We Are</span>
-        <h2 class="section-title">A <em>Brotherhood</em></h2>
-        <div class="gold-rule"></div>
-        <p class="section-body">Our mission is to support men in the quest for lives of compassion, integrity, responsibility, and balance. Through mutually supportive work, our fellowship helps men develop as sons, fathers, brothers, companions, and members of society.</p>
-        <br>
-        <p class="section-body">We are a caring, intentionally diverse brotherhood, committed to social justice and offering opportunities for intimate sharing, personal growth, and spiritual deepening.</p>
-        <br>
-        <div style="display:flex; gap:16px; flex-wrap:wrap;">
-          <a href="about.html" class="btn-primary">About the Fellowship</a>
-          <a href="history.html" class="btn-secondary">Our History</a>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="values-list">
-          <div class="value-item">
-            <div class="value-num">01</div>
-            <div class="value-text">
-              <strong>Compassion</strong>
-              <p>For ourselves and those around us — without condition or reserve.</p>
-            </div>
-          </div>
-          <div class="value-item">
-            <div class="value-num">02</div>
-            <div class="value-text">
-              <strong>Integrity</strong>
-              <p>Showing up honestly in all our relationships, especially the hard ones.</p>
-            </div>
-          </div>
-          <div class="value-item">
-            <div class="value-num">03</div>
-            <div class="value-text">
-              <strong>Responsibility</strong>
-              <p>To our families, our communities, and the wider world we share.</p>
-            </div>
-          </div>
-          <div class="value-item">
-            <div class="value-num">04</div>
-            <div class="value-text">
-              <strong>Balance</strong>
-              <p>Nurturing our whole selves — mind, body, and spirit.</p>
-            </div>
-          </div>
-        </div>
+    <h2>Recent and upcoming</h2>
+    <div class="pics">
+      <figure><a href="gatherings.html" aria-label="Yule Log Celebration, see details on the Gatherings page"><img src="assets/images/yule-log-flyer-2026.jpg" alt="Flyer for the Yule Log Celebration" width="900" height="1164" loading="lazy"></a><figcaption><b>Yule Log Celebration</b>December 28, evening in the Common Room</figcaption></figure>
+      <div class="stack">
+        <figure><a href="renewals.html" aria-label="Spring Renewal 2026, see details on the Renewals page"><img src="assets/images/spring-renewal-crop.jpg" alt="Spring Renewal 2026 group photograph" width="1146" height="568" loading="lazy"></a><figcaption><b>Spring Renewal</b>Strength for the Journey, April 17 to 19</figcaption></figure>
+        <figure><img src="assets/archive/photos/fall2025-altar-circle.jpg" alt="Fall 2025 Renewal, Saturday night altar circle" width="1280" height="931" loading="lazy" style="aspect-ratio:16/8"><figcaption><b>Saturday night altar circle</b>Fall 2025 Renewal at Camp Stevens</figcaption></figure>
       </div>
     </div>
   </div>
 </section>
 
-<!-- PORTAL NAVIGATION TILES -->
-<section style="background:var(--ink); padding:100px 24px;">
+<section class="band">
   <div class="container">
-    <div class="reveal">
-      <span class="section-label" style="color:var(--gold);">Explore the Site</span>
-      <h2 class="section-title" style="color:var(--parch);">Everything in the <em style="color:var(--burnt-lt);">Fellowship</em></h2>
-      <div class="gold-rule"></div>
-      <p class="section-body" style="color:rgba(245,236,215,0.7);">From monthly gatherings to mountain retreats, chants to focus groups — find everything about our community below.</p>
-    </div>
-
-    <div class="portal-grid reveal">
-
-      <a href="gatherings.html" class="portal-tile">
-        <span class="portal-tile-icon">🌙</span>
-        <div class="portal-tile-label">Monthly Meetings</div>
-        <div class="portal-tile-title">Fourth Mondays</div>
-        <div class="portal-tile-desc">Potluck dinner, check-in circle, and discussion. The heartbeat of the fellowship — open to all men, every fourth Monday.</div>
-        <div class="portal-tile-arrow">→</div>
-      </a>
-
-      <a href="renewals.html" class="portal-tile">
-        <span class="portal-tile-icon">🏕️</span>
-        <div class="portal-tile-label">Retreats</div>
-        <div class="portal-tile-title">Renewal Weekends</div>
-        <div class="portal-tile-desc">Three-day mountain retreats each fall and spring. Life-changing events for many men — newcomers especially welcome.</div>
-        <div class="portal-tile-arrow">→</div>
-      </a>
-
-      <a href="focus-groups.html" class="portal-tile">
-        <span class="portal-tile-icon">🤲</span>
-        <div class="portal-tile-label">Deep Community</div>
-        <div class="portal-tile-title">Focus Groups</div>
-        <div class="portal-tile-desc">Small, ongoing groups of 5–8 men meeting regularly. Where the deepest work of the fellowship happens.</div>
-        <div class="portal-tile-arrow">→</div>
-      </a>
-
-      <a href="handbook.html" class="portal-tile">
-        <span class="portal-tile-icon">📖</span>
-        <div class="portal-tile-label">Chants, Songs &amp; Norms</div>
-        <div class="portal-tile-title">The Handbook</div>
-        <div class="portal-tile-desc">All 15 chants, 7 songs, poems, traditions, and the agreements that hold our circle. The living guide to fellowship life.</div>
-        <div class="portal-tile-arrow">→</div>
-      </a>
-
-      <a href="connecting.html" class="portal-tile">
-        <span class="portal-tile-icon">🙌</span>
-        <div class="portal-tile-label">New Members</div>
-        <div class="portal-tile-title">Connect &amp; Join</div>
-        <div class="portal-tile-desc">How to join, FAQ, the Reciprocity Ring, and how to reach Steering Committee members. Start here if you're new.</div>
-        <div class="portal-tile-arrow">→</div>
-      </a>
-
-      <a href="about.html" class="portal-tile">
-        <span class="portal-tile-icon">🕯️</span>
-        <div class="portal-tile-label">Mission &amp; Values</div>
-        <div class="portal-tile-title">About Us</div>
-        <div class="portal-tile-desc">Who we are, what we believe, and who leads the fellowship. The full picture of UUMF.</div>
-        <div class="portal-tile-arrow">→</div>
-      </a>
-
-      <a href="history.html" class="portal-tile">
-        <span class="portal-tile-icon">📜</span>
-        <div class="portal-tile-label">Where We Came From</div>
-        <div class="portal-tile-title">Our History</div>
-        <div class="portal-tile-desc">The story of how this fellowship began and what has sustained it across the years. A story still being written.</div>
-        <div class="portal-tile-arrow">→</div>
-      </a>
-
-    </div>
+    <h2>What we hold</h2>
+    <p class="lead" style="margin-top:var(--space-md)">Our mission is to support men in the quest for lives of compassion, integrity, responsibility, and balance. We are a caring, intentionally diverse brotherhood, committed to social justice and offering opportunities for intimate sharing, personal growth, and spiritual deepening.</p>
+    <ul class="index">
+      <li><b>Compassion</b><p>For ourselves and those around us, without condition or reserve.</p></li>
+      <li><b>Integrity</b><p>Showing up honestly in all our relationships, especially the hard ones.</p></li>
+      <li><b>Responsibility</b><p>To our families, our communities, and the wider world we share.</p></li>
+      <li><b>Balance</b><p>Nurturing our whole selves: mind, body, and spirit.</p></li>
+    </ul>
+    <div class="acts"><a class="btn btn--primary" href="about.html">About the fellowship</a><a class="btn" href="history.html">Our history</a></div>
   </div>
 </section>
+</main>
 
 <div id="footer-placeholder"></div>
 
-<script src="assets/js/components.js"></script>
-<script>loadPartials();</script>
+<script src="assets/js/components.js?v=ui1"></script>
+<script>loadPartials('assets/partials/uu-nav.html?v=ui1', 'assets/partials/uu-footer.html?v=ui1');</script>
+<script src="assets/js/uu-swipe.js?v=ui1"></script>
 </body>
 </html>
