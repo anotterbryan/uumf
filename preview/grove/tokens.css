@@ -19,3 +19,32 @@
   --shadow-card: none;
   --tracking-display: -0.005em; --display-weight: 400;
 }
+/* Grove palettes: four colourways on the same tokens. Hedge is the default in tokens.css. */
+:root {
+  --hero-ink: var(--color-ink); --hero-accent: var(--color-accent); --hero-accent-2: var(--color-accent-2); --hero-accent-ink: var(--color-accent-ink);
+  --scrim: var(--color-paper); --band-figure: var(--color-accent-deep);
+  --sw-hedge: oklch(24% 0.052 158); --sw-hedge-dot: oklch(87% 0.19 118);
+  --sw-sloe: oklch(25% 0.06 320); --sw-sloe-dot: oklch(88% 0.15 95);
+  --sw-tide: oklch(26% 0.045 225); --sw-tide-dot: oklch(82% 0.13 55);
+  --sw-meadow: oklch(95% 0.025 95); --sw-meadow-dot: oklch(46% 0.12 128);
+}
+:root[data-palette="sloe"] {
+  --color-paper: oklch(25% 0.06 320); --color-paper-2: oklch(20% 0.05 320); --color-paper-3: oklch(30% 0.06 320);
+  --color-ink: oklch(94% 0.02 80); --color-ink-2: oklch(83% 0.035 330); --color-muted: oklch(72% 0.045 330);
+  --color-rule: oklch(37% 0.06 320);
+  --color-accent: oklch(88% 0.15 95); --color-accent-2: oklch(92% 0.12 95); --color-accent-deep: oklch(48% 0.12 80); --color-accent-ink: oklch(24% 0.06 320); --color-focus: oklch(92% 0.12 95);
+}
+:root[data-palette="tide"] {
+  --color-paper: oklch(26% 0.045 225); --color-paper-2: oklch(21% 0.04 225); --color-paper-3: oklch(31% 0.045 225);
+  --color-ink: oklch(95% 0.015 85); --color-ink-2: oklch(84% 0.03 215); --color-muted: oklch(72% 0.04 215);
+  --color-rule: oklch(38% 0.045 225);
+  --color-accent: oklch(82% 0.13 55); --color-accent-2: oklch(88% 0.1 60); --color-accent-deep: oklch(50% 0.13 45); --color-accent-ink: oklch(22% 0.04 225); --color-focus: oklch(88% 0.1 60);
+}
+:root[data-palette="meadow"] {
+  --color-paper: oklch(95% 0.025 95); --color-paper-2: oklch(97.5% 0.015 95); --color-paper-3: oklch(90% 0.035 100);
+  --color-ink: oklch(26% 0.05 158); --color-ink-2: oklch(36% 0.05 155); --color-muted: oklch(46% 0.05 150);
+  --color-rule: oklch(84% 0.04 100);
+  --color-accent: oklch(46% 0.12 128); --color-accent-2: oklch(40% 0.11 130); --color-accent-deep: oklch(46% 0.12 128); --color-accent-ink: oklch(97% 0.02 95); --color-focus: oklch(46% 0.12 128);
+  --hero-ink: oklch(95% 0.025 95); --hero-accent: oklch(87% 0.19 118); --hero-accent-2: oklch(92% 0.13 118); --hero-accent-ink: oklch(22% 0.05 158);
+  --scrim: oklch(24% 0.052 158); --band-figure: oklch(87% 0.19 118);
+}

@@ -15,7 +15,6 @@
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: H, the poster hero is photograph-led so the headline stays short, kept because the scrim holds contrast */
 @import url("./tokens.css");
 @import url("./base.css");
-@import url("./palettes.css");
 
 .nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
 .nav .container { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: var(--space-lg); }
@@ -105,7 +104,7 @@
   .nav nav { flex: 1 1 100%; min-width: 0; }
   .nav ul { gap: var(--space-md); }
 }
-.dock { position: fixed; z-index: var(--z-toast); left: 50%; bottom: var(--space-md); transform: translateX(-50%); display: flex; align-items: center; gap: var(--space-xs); max-width: calc(100% - 24px); overflow-x: auto; padding: var(--space-xs); background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-pill); box-shadow: 0 10px 30px color-mix(in oklab, var(--color-ink) 25%, transparent); scrollbar-width: none; }
+.dock { position: fixed; z-index: var(--z-toast); left: 50%; bottom: var(--space-md); transform: translateX(-50%); display: flex; align-items: center; gap: var(--space-xs); max-width: calc(100% - 24px); overflow-x: auto; padding: var(--space-xs); background: var(--color-paper-2); border-radius: var(--radius-pill); box-shadow: 0 10px 30px color-mix(in oklab, var(--color-ink) 25%, transparent); scrollbar-width: none; }
 .dock b { font-weight: 500; font-size: var(--text-sm); color: var(--color-ink-2); padding-inline: var(--space-sm); white-space: nowrap; }
 .dock button { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-md) 0 var(--space-sm); border: var(--rule-hair) solid transparent; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; cursor: pointer; white-space: nowrap; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
 .dock button:hover { background: var(--color-paper-3); }
