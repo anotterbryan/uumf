@@ -15,6 +15,7 @@
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: H, the poster hero is photograph-led so the headline stays short, kept because the scrim holds contrast */
 @import url("./tokens.css");
 @import url("./base.css");
+@import url("./palettes.css");
 
 .nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
 .nav .container { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: var(--space-lg); }
@@ -33,14 +34,16 @@
 
 .hero { position: relative; min-height: min(86svh, 760px); display: grid; align-items: end; overflow: clip; }
 .hero > img { position: absolute; left: 0; top: -28px; width: 100%; height: calc(100% + 28px); object-fit: cover; filter: saturate(.9) contrast(1.05) brightness(.72); }
-.hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, color-mix(in oklab, var(--color-paper) 92%, transparent) 8%, color-mix(in oklab, var(--color-paper) 55%, transparent) 55%, color-mix(in oklab, var(--color-paper) 25%, transparent)); }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, color-mix(in oklab, var(--scrim) 92%, transparent) 8%, color-mix(in oklab, var(--scrim) 55%, transparent) 55%, color-mix(in oklab, var(--scrim) 25%, transparent)); }
 .hero .container { position: relative; z-index: 2; padding-block: var(--space-3xl) var(--space-2xl); }
-.hero .lead { margin-top: var(--space-md); color: var(--color-ink); }
+.hero { color: var(--hero-ink); --color-accent: var(--hero-accent); --color-accent-2: var(--hero-accent-2); --color-accent-ink: var(--hero-accent-ink); }
+.hero h1 { color: var(--hero-ink); }
+.hero .lead { margin-top: var(--space-md); color: var(--hero-ink); }
 .hero .acts { display: flex; gap: var(--space-sm); flex-wrap: wrap; margin-top: var(--space-xl); }
 
 .cream { background: var(--color-ink); color: var(--color-paper); --color-rule: color-mix(in oklab, var(--color-paper) 22%, var(--color-ink)); }
 .cream .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl); align-items: center; padding-block: var(--space-xl); }
-.cream .figure { font-family: var(--font-display); font-size: var(--text-display-s); line-height: 1; color: var(--color-accent-deep); font-variant-numeric: lining-nums tabular-nums; }
+.cream .figure { font-family: var(--font-display); font-size: var(--text-display-s); line-height: 1; color: var(--band-figure); font-variant-numeric: lining-nums tabular-nums; }
 .cream p { margin-top: var(--space-xs); color: var(--color-paper); }
 .cream .acts { display: flex; justify-content: flex-end; }
 .cream .btn { border-color: var(--color-paper); color: var(--color-paper); }
@@ -63,7 +66,7 @@
 .tk-card .when { font-size: var(--text-sm); color: var(--color-ink-2); }
 .tk-card b { display: block; font-family: var(--font-display); font-weight: 400; font-size: var(--text-3xl); line-height: 1.08; margin-top: var(--space-xs); }
 .tk-card p { color: var(--color-ink-2); margin-top: var(--space-md); }
-.tk-card .go { margin-top: var(--space-lg); border-top: 1.5px solid var(--color-accent); padding-top: var(--space-sm); font-weight: 700; font-size: var(--text-sm); color: var(--color-accent); }
+.tk-card .go { margin-top: var(--space-lg); border-top: 1.5px solid var(--color-accent); padding-top: var(--space-sm); font-weight: 700; font-size: var(--text-sm); color: var(--color-accent-2); }
 .prog { margin: var(--space-lg) auto 0; max-width: var(--container); padding-inline: var(--gutter); display: flex; align-items: center; gap: var(--space-md); }
 .prog i { display: block; flex: 1; height: 2px; background: var(--color-rule); }
 .prog i::after { content: ""; display: block; height: 100%; background: var(--color-accent); transform: scaleX(var(--p, 0)); transform-origin: left; }
@@ -102,6 +105,16 @@
   .nav nav { flex: 1 1 100%; min-width: 0; }
   .nav ul { gap: var(--space-md); }
 }
+.dock { position: fixed; z-index: var(--z-toast); left: 50%; bottom: var(--space-md); transform: translateX(-50%); display: flex; align-items: center; gap: var(--space-xs); max-width: calc(100% - 24px); overflow-x: auto; padding: var(--space-xs); background: var(--color-paper-2); border: var(--rule-hair) solid var(--color-muted); border-radius: var(--radius-pill); box-shadow: 0 10px 30px color-mix(in oklab, var(--color-ink) 25%, transparent); scrollbar-width: none; }
+.dock b { font-weight: 500; font-size: var(--text-sm); color: var(--color-ink-2); padding-inline: var(--space-sm); white-space: nowrap; }
+.dock button { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: 0 var(--space-md) 0 var(--space-sm); border: var(--rule-hair) solid transparent; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); font-size: var(--text-sm); font-weight: 500; cursor: pointer; white-space: nowrap; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+.dock button:hover { background: var(--color-paper-3); }
+.dock button[aria-pressed="true"] { border-color: var(--color-accent); background: var(--color-paper-3); }
+.dock button:active { transform: translateY(1px); }
+.dock .sw { position: relative; width: 28px; height: 28px; border-radius: 50%; background: var(--c1); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--color-ink) 30%, transparent); }
+.dock .sw::after { content: ""; position: absolute; right: 3px; bottom: 3px; width: 12px; height: 12px; border-radius: 50%; background: var(--c2); }
+body { padding-bottom: 88px; }
+@media (max-width: 40rem) { .dock b { display: none; } .dock { justify-content: flex-start; } }
 </style>
 </head>
 <body>
@@ -187,6 +200,19 @@
     <ul><li><a href="../../about.html">About</a></li><li><a href="../../gatherings.html">Gatherings</a></li><li><a href="../../renewals.html">Renewals</a></li><li><a href="../../handbook.html">Handbook</a></li><li><a href="../../connecting.html">Connect</a></li><li><a href="https://www.firstuusandiego.org">First UU San Diego</a></li></ul>
   </div>
 </footer>
+<div class="dock" role="group" aria-label="Color choice">
+  <b>Color</b>
+  <button type="button" data-p="hedge" aria-pressed="true"><span class="sw" style="--c1:var(--sw-hedge);--c2:var(--sw-hedge-dot)"></span>Hedge</button>
+  <button type="button" data-p="sloe" aria-pressed="false"><span class="sw" style="--c1:var(--sw-sloe);--c2:var(--sw-sloe-dot)"></span>Sloe</button>
+  <button type="button" data-p="tide" aria-pressed="false"><span class="sw" style="--c1:var(--sw-tide);--c2:var(--sw-tide-dot)"></span>Tide</button>
+  <button type="button" data-p="meadow" aria-pressed="false"><span class="sw" style="--c1:var(--sw-meadow);--c2:var(--sw-meadow-dot)"></span>Meadow</button>
+</div>
+<script>
+(function(){var r=document.documentElement,b=[].slice.call(document.querySelectorAll('.dock button')),ok=b.map(function(x){return x.dataset.p});
+function set(p,save){if(ok.indexOf(p)<0)p='hedge';if(p==='hedge')r.removeAttribute('data-palette');else r.setAttribute('data-palette',p);b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.p===p?'true':'false')});if(save){try{localStorage.setItem('uumf-grove-palette',p)}catch(e){}}}
+var q=new URLSearchParams(location.search).get('palette'),st=null;try{st=localStorage.getItem('uumf-grove-palette')}catch(e){}
+set(q||st||'hedge',false);b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.p,true)})});})();
+</script>
 <script src="../swipe.js"></script>
 </body>
 </html>
