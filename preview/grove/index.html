@@ -14,8 +14,8 @@
  * hero: Poster, the Spring Renewal photograph under a green scrim · nav: wordmark left, links right · footer: a mast with the address over the links · imagery: the fellowship's own photographs · signature: a horizontal track of field-guide entries that tilt toward the centre as you swipe · hedgerow: hedge
  * axes: dark/high-contrast-serif/chromatic-green · posture: drenched · contrast: pass · fold: pass · v2.0.0 */
 /* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: H, the poster hero is photograph-led so the headline stays short, kept because the scrim holds contrast */
-@import url("./tokens.css?v=20261228b");
-@import url("./base.css?v=20261228b");
+@import url("./tokens.css?v=20261228c");
+@import url("./base.css?v=20261228c");
 
 .nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-hair) solid var(--color-rule); }
 .nav .container { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: var(--space-lg); }
@@ -202,17 +202,19 @@ body { padding-bottom: 88px; }
 </footer>
 <div class="dock" role="group" aria-label="Color choice">
   <b>Color</b>
-  <button type="button" data-p="hedge" aria-pressed="true"><span class="sw" style="--c1:var(--sw-hedge);--c2:var(--sw-hedge-dot)"></span>Hedge</button>
-  <button type="button" data-p="sloe" aria-pressed="false"><span class="sw" style="--c1:var(--sw-sloe);--c2:var(--sw-sloe-dot)"></span>Sloe</button>
-  <button type="button" data-p="tide" aria-pressed="false"><span class="sw" style="--c1:var(--sw-tide);--c2:var(--sw-tide-dot)"></span>Tide</button>
-  <button type="button" data-p="meadow" aria-pressed="false"><span class="sw" style="--c1:var(--sw-meadow);--c2:var(--sw-meadow-dot)"></span>Meadow</button>
+  <button type="button" data-p="grove" aria-pressed="true"><span class="sw" style="--c1:var(--sw-grove);--c2:var(--sw-grove-dot)"></span>Grove</button>
+  <button type="button" data-p="hearth" aria-pressed="false"><span class="sw" style="--c1:var(--sw-hearth);--c2:var(--sw-hearth-dot)"></span>Hearth</button>
+  <button type="button" data-p="almanac" aria-pressed="false"><span class="sw" style="--c1:var(--sw-almanac);--c2:var(--sw-almanac-dot)"></span>Almanac</button>
+  <button type="button" data-p="ink" aria-pressed="false"><span class="sw" style="--c1:var(--sw-ink);--c2:var(--sw-ink-dot)"></span>Ink</button>
+  <button type="button" data-p="today" aria-pressed="false"><span class="sw" style="--c1:var(--sw-today);--c2:var(--sw-today-dot)"></span>Site today</button>
+  <button type="button" data-p="todaydark" aria-pressed="false"><span class="sw" style="--c1:var(--sw-todaydark);--c2:var(--sw-todaydark-dot)"></span>Today, dark</button>
 </div>
 <script>
 (function(){var r=document.documentElement,b=[].slice.call(document.querySelectorAll('.dock button')),ok=b.map(function(x){return x.dataset.p});
-function set(p,save){if(ok.indexOf(p)<0)p='hedge';if(p==='hedge')r.removeAttribute('data-palette');else r.setAttribute('data-palette',p);b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.p===p?'true':'false')});if(save){try{localStorage.setItem('uumf-grove-palette',p)}catch(e){}}}
+function set(p,save){if(ok.indexOf(p)<0)p='grove';if(p==='grove')r.removeAttribute('data-palette');else r.setAttribute('data-palette',p);b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.p===p?'true':'false')});if(save){try{localStorage.setItem('uumf-grove-palette',p)}catch(e){}}}
 var q=new URLSearchParams(location.search).get('palette'),st=null;try{st=localStorage.getItem('uumf-grove-palette')}catch(e){}
-set(q||'hedge',false);b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.p,true)})});})();
+set(q||'grove',false);b.forEach(function(x){x.addEventListener('click',function(){set(x.dataset.p,true)})});})();
 </script>
-<script src="../swipe.js?v=20261228b"></script>
+<script src="../swipe.js?v=20261228c"></script>
 </body>
 </html>
