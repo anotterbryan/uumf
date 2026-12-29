@@ -27,6 +27,7 @@
   --sw-grove: oklch(24% 0.052 158); --sw-grove-dot: oklch(78% 0.12 40);
   --sw-hearth: oklch(13% 0.012 40); --sw-hearth-dot: oklch(70% 0.2 45);
   --sw-almanac: oklch(94% 0.03 80); --sw-almanac-dot: oklch(54% 0.2 24);
+  --sw-inkember: oklch(99.5% 0.003 100); --sw-inkember-dot: oklch(70% 0.2 45);
   --sw-ink: oklch(99.5% 0.003 100); --sw-ink-dot: oklch(50% 0.095 188);
   --sw-today: oklch(94.5% 0.033 92); --sw-today-dot: oklch(53% 0.17 39);
   --sw-todaydark: oklch(18% 0.02 60); --sw-todaydark-dot: oklch(66% 0.18 40);
@@ -66,4 +67,14 @@
   --color-ink: oklch(94.5% 0.033 92); --color-ink-2: oklch(86% 0.04 90); --color-muted: oklch(72% 0.05 85);
   --color-rule: oklch(32% 0.035 58);
   --color-accent: oklch(66% 0.18 40); --color-accent-2: oklch(72% 0.17 42); --color-accent-deep: oklch(50% 0.17 39); --color-accent-ink: oklch(16% 0.02 60); --color-focus: oklch(72% 0.17 42);
+}
+
+:root[data-palette="inkember"] {
+  --color-paper: oklch(99.5% 0.003 100); --color-paper-2: oklch(97% 0.004 100); --color-paper-3: oklch(94% 0.006 100);
+  --color-ink: oklch(16% 0.004 100); --color-ink-2: oklch(28% 0.004 100); --color-muted: oklch(44% 0.004 100);
+  --color-rule: oklch(89% 0.004 100);
+  --color-accent: oklch(70% 0.2 45); --color-accent-2: oklch(48% 0.17 40); --color-accent-deep: oklch(50% 0.17 40); --color-accent-ink: oklch(14% 0.02 40); --color-focus: oklch(50% 0.17 40);
+  --btn-line: oklch(48% 0.17 40);
+  --hero-ink: oklch(99% 0.003 100); --hero-accent: oklch(70% 0.2 45); --hero-accent-2: oklch(76% 0.19 56); --hero-accent-ink: oklch(14% 0.02 40);
+  --scrim: oklch(16% 0.01 60); --band-figure: oklch(76% 0.19 56);
 }
