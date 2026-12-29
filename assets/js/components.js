@@ -12,8 +12,8 @@
 // potluck + discussion window) when left out.
 const UUMF_SPECIAL_OCCASIONS = [
   { date: '2026-02-23', icon: '🍽️', label: 'Annual Banquet',     detail: 'Catered banquet replaces the regular potluck — Hillcrest Campus' },
-  { date: '2026-04-17', icon: '🌲', label: 'Spring Renewal Weekend', detail: 'Fri Apr 17 – Sun Apr 19 · Camp de Benneville Pines, Angelus Oak, CA', endDate: '2026-04-19', standalone: true, startTime: '18:00', endTime: '12:00' },
-  { date: '2026-12-28', icon: '🪵', label: 'Yule Log Ceremony',  detail: 'A seasonal tradition of reflection and release — Hillcrest Campus', startTime: '17:30', endTime: '20:30' },
+  { date: '2026-04-17', icon: '🌲', label: 'Spring Renewal Weekend', detail: 'Fri Apr 17 – Sun Apr 19 · Camp de Benneville Pines, Angelus Oak, CA', endDate: '2026-04-19', standalone: true, startTime: '18:00', endTime: '12:00', flyer: 'assets/archive/renewals/Spring_2026_Renewal_Flyer.pdf' },
+  { date: '2026-12-28', icon: '🪵', label: 'Yule Log Ceremony',  detail: 'A seasonal tradition of reflection and release — Hillcrest Campus', startTime: '17:30', endTime: '20:30', flyer: 'assets/yule-log-flyer-2026.pdf' },
 ];
 
 function uumfDateOnly(d) { return new Date(d.getFullYear(), d.getMonth(), d.getDate()); }
@@ -61,6 +61,7 @@ function nextGathering() {
       detail: standalone.detail,
       icon: standalone.icon,
       isToday: inProgress,
+      flyer: standalone.flyer || null,
     };
   }
 
@@ -71,6 +72,7 @@ function nextGathering() {
     detail: sameDaySpecial ? sameDaySpecial.detail : 'Potluck at 6pm, discussion 7 to 9pm, Hillcrest Campus Common Room',
     icon: sameDaySpecial ? sameDaySpecial.icon : null,
     isToday,
+    flyer: sameDaySpecial ? (sameDaySpecial.flyer || null) : null,
   };
 }
 
@@ -86,6 +88,17 @@ document.addEventListener('DOMContentLoaded', () => {
   if (detailEl) detailEl.textContent = g.detail;
   if (labelEl) {
     labelEl.textContent = (g.icon && !document.body.classList.contains('uu') ? g.icon + ' ' : '') + g.label;
+  }
+  // Make the band tappable: a special occasion with a flyer opens the flyer,
+  // anything else opens the calendar. Add `flyer: 'path'` to a special in
+  // UUMF_SPECIAL_OCCASIONS to give it one.
+  const linkEl = document.querySelector('.next-gathering-link');
+  if (linkEl) {
+    linkEl.href = g.flyer || 'gatherings.html#dates';
+    if (g.flyer) { linkEl.target = '_blank'; linkEl.rel = 'noopener'; } else { linkEl.removeAttribute('target'); }
+    linkEl.setAttribute('aria-label', (g.flyer ? 'Open the flyer: ' : 'See the full calendar: ') + g.label + ', ' + g.dateLine);
+    const hint = linkEl.querySelector('.next-gathering-hint');
+    if (hint) hint.textContent = g.flyer ? 'Open the flyer (PDF)' : 'See the full calendar';
   }
   if (g.isToday) {
     const card = dateEl.closest('.next-gathering');

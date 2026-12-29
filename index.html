@@ -23,7 +23,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/uu-tokens.css?v=ui1">
 <link rel="stylesheet" href="assets/css/uu-base.css?v=ui1">
-<link rel="stylesheet" href="assets/css/uu-system.css?v=ui1">
+<link rel="stylesheet" href="assets/css/uu-system.css?v=ui2">
 </head>
 <body class="uu">
 
@@ -54,9 +54,12 @@
 <section class="cream" aria-label="Next gathering">
   <div class="container next-gathering">
     <div>
-      <p class="next-gathering-label">Next gathering</p>
-      <div class="figure next-gathering-date">Fourth Monday</div>
-      <p class="next-gathering-detail">Potluck at 6pm, discussion 7 to 9pm, Hillcrest Campus Common Room</p>
+      <a class="next-gathering-link" href="gatherings.html#dates">
+        <p class="next-gathering-label">Next gathering</p>
+        <div class="figure next-gathering-date">Fourth Monday</div>
+        <p class="next-gathering-detail">Potluck at 6pm, discussion 7 to 9pm, Hillcrest Campus Common Room</p>
+        <p class="next-gathering-hint">See the full calendar</p>
+      </a>
       <div class="next-gathering-cal-slot"></div>
     </div>
     <div class="acts"><a class="btn btn--primary" href="gatherings.html">Full calendar</a></div>
@@ -117,7 +120,7 @@
 
 <div id="footer-placeholder"></div>
 
-<script src="assets/js/components.js?v=ui1"></script>
+<script src="assets/js/components.js?v=ui2"></script>
 <script>loadPartials('assets/partials/uu-nav.html?v=ui1', 'assets/partials/uu-footer.html?v=ui1');</script>
 <script src="assets/js/uu-swipe.js?v=ui1"></script>
 </body>
