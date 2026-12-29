@@ -1180,7 +1180,7 @@ table.recip td textarea:focus { border-bottom-color: var(--burnt); }
   background: var(--burnt);
   color: white;
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 0.75rem;
+  font-size: 1rem;
   letter-spacing: 0.18em;
   padding: 6px 16px;
   margin-bottom: 16px;
@@ -1188,14 +1188,14 @@ table.recip td textarea:focus { border-bottom-color: var(--burnt); }
 
 .flyer-card-title {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-size: clamp(2rem, 4vw, 2.8rem);
   font-weight: 700;
   color: var(--ink);
   margin: 0;
 }
 
 .flyer-card-subtitle {
-  font-size: 1.05rem;
+  font-size: 1.35rem;
   font-style: italic;
   color: var(--burnt);
   margin: 6px 0 0;
@@ -1216,16 +1216,23 @@ table.recip td textarea:focus { border-bottom-color: var(--burnt); }
 
 .flyer-card-facts strong {
   font-family: 'Bebas Neue', sans-serif;
-  font-size: 0.78rem;
-  letter-spacing: 0.15em;
-  color: var(--gold);
+  font-size: 1.35rem;
+  letter-spacing: 0.12em;
+  color: var(--burnt);
 }
 
 .flyer-card-facts span {
-  font-size: 0.95rem;
+  font-size: 1.2rem;
   color: var(--ink-lt);
-  line-height: 1.5;
+  line-height: 1.55;
 }
+.flyer-card a:not(.btn-primary):not(.btn-secondary) {
+  color: var(--burnt);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+.flyer-card a:hover { color: var(--burnt-dk); }
 
 /* Flyer image variant — for when artwork (a scanned/designed flyer) is
    supplied rather than built from text facts. Use an <img> inside a
