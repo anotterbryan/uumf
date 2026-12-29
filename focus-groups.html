@@ -11,19 +11,22 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<meta name="theme-color" content="#1a0f05">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Focus Groups — UU Men's Fellowship">
 <meta property="og:description" content="UUMF Focus Groups — small, long-term support groups of 5–8 men built on trust, confidentiality, and commitment.">
 <meta property="og:image" content="https://anotterbryan.github.io/uumf/assets/images/uumf-logo.png">
 <meta property="og:url" content="https://anotterbryan.github.io/uumf/focus-groups.html">
-<title>Focus Groups — UU Men's Fellowship</title>
+<title>Focus Groups — UU Men’s Fellowship</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/uu-tokens.css?v=ui9">
+<link rel="stylesheet" href="assets/css/uu-legacy.css?v=ui9">
+<link rel="stylesheet" href="assets/css/uu-system.css?v=ui9">
+<link rel="stylesheet" href="assets/css/uu-pages.css?v=ui9">
 </head>
-<body>
+<body class="uu">
 
 <div id="nav-placeholder"></div>
 
@@ -33,7 +36,7 @@
     <span class="section-label" style="color:var(--gold);">Deep Community</span>
     <h1 class="section-title" style="color:var(--parch); font-size:clamp(2.5rem,6vw,4rem);">Focus <em style="color:var(--burnt-lt);">Groups</em></h1>
     <div class="gold-rule" style="margin:24px auto;"></div>
-    <p class="section-body" style="color:rgba(245,236,215,0.7); margin:0 auto;">Small groups of five to eight men meeting regularly — built on trust, confidentiality, and long-term commitment.</p>
+    <p class="section-body" style="color:color-mix(in oklab, var(--parch) 76%, transparent); margin:0 auto;">Small groups of five to eight men meeting regularly — built on trust, confidentiality, and long-term commitment.</p>
   </div>
 </section>
 
@@ -97,7 +100,7 @@
       <span class="section-label" style="color:var(--gold);">How It Works</span>
       <h2 class="section-title" style="color:var(--parch);">A Typical <em style="color:var(--burnt-lt);">Meeting</em></h2>
       <div class="gold-rule"></div>
-      <p class="section-body" style="color:rgba(245,236,215,0.7);">Each group finds its own rhythm, but most follow a similar pattern.</p>
+      <p class="section-body" style="color:color-mix(in oklab, var(--parch) 76%, transparent);">Each group finds its own rhythm, but most follow a similar pattern.</p>
     </div>
 
     <div class="meetings-grid reveal" style="margin-top:60px; grid-template-columns:repeat(3,1fr);">
@@ -134,10 +137,10 @@
          EDIT: FOCUS GROUP CTA
          Update this section if the process for joining changes.
          ============================================================ -->
-    <div class="support-form-card reveal" style="background:var(--ink); border:1px solid rgba(196,149,42,0.2); margin-top:48px; text-align:center; padding:56px 40px;">
+    <div class="support-form-card reveal" style="background:var(--ink); border:1px solid color-mix(in oklab, var(--gold) 20%, transparent); margin-top:48px; text-align:center; padding:56px 40px;">
       <div style="font-size:2.5rem; margin-bottom:16px;">🤲</div>
-      <h3 style="font-family:'Playfair Display',serif; font-size:1.6rem; color:var(--parch); margin-bottom:16px;">Interested in a Focus Group?</h3>
-      <p style="color:rgba(245,236,215,0.7); font-size:1.05rem; line-height:1.8; max-width:520px; margin:0 auto 32px;">
+      <h3 style="font-family:var(--font-display); font-size:1.6rem; color:var(--parch); margin-bottom:16px;">Interested in a Focus Group?</h3>
+      <p style="color:color-mix(in oklab, var(--parch) 76%, transparent); font-size:1.05rem; line-height:1.8; max-width:520px; margin:0 auto 32px;">
         Bring it up at the next Fourth Monday gathering. Any Steering Committee member can connect you with the Focus Group Coordinator, who matches men to open groups based on availability and fit.
       </p>
       <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
@@ -147,9 +150,9 @@
     </div>
 
     <div class="reveal" style="margin-top:48px;">
-      <p style="font-style:italic; color:var(--ink-lt); font-size:1rem; line-height:1.8; max-width:680px;">
+      <p style="font-style:normal; color:var(--ink-lt); font-size:1rem; line-height:1.8; max-width:680px;">
         "I joined the fellowship for the monthly meetings. I stayed because of my focus group. These are the men who know me most — who've been there through the hardest years and the best ones."
-        <br><span style="color:var(--burnt); font-family:'Bebas Neue',sans-serif; letter-spacing:0.1em; font-size:0.85rem; font-style:normal;">— A UUMF member</span>
+        <br><span style="color:var(--burnt); font-family:var(--font-body); letter-spacing:0; font-size:1.06rem; font-style:normal;">— A UUMF member</span>
       </p>
     </div>
   </div>
@@ -157,7 +160,7 @@
 
 <div id="footer-placeholder"></div>
 
-<script src="assets/js/components.js"></script>
-<script>loadPartials();</script>
+<script src="assets/js/components.js?v=ui9"></script>
+<script>loadPartials('assets/partials/uu-nav.html?v=ui9', 'assets/partials/uu-footer.html?v=ui9');</script>
 </body>
 </html>

@@ -1,0 +1,84 @@
+/* UU design system · inner pages. Maps the original page vocabulary (page-hero, section-title, meeting cards, chants, FAQ...) onto the new tokens, so every page matches the homepage. Load order: uu-tokens.css, uu-legacy.css, uu-system.css, uu-pages.css. */
+
+/* Original colour names now point at the new tokens. Dark sections swap to the ember accent. */
+:root {
+  --ink: var(--color-ink); --ink-lt: var(--color-ink-2); --parch: var(--color-paper); --parch-dk: var(--color-rule); --smoke: var(--color-paper-2); --white: var(--color-paper);
+  --burnt: var(--color-accent-2); --burnt-dk: var(--color-accent-deep); --burnt-lt: var(--color-accent); --gold: var(--color-accent-2); --gold-lt: var(--color-accent);
+}
+[style*="background:var(--ink)"], [style*="background: var(--ink)"], .page-hero, .meeting-card.dark {
+  --burnt: var(--color-accent); --gold: var(--color-accent); --burnt-lt: var(--hero-accent-2); --gold-lt: var(--hero-accent-2);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 140px; overflow-x: clip; }
+body.uu { font-family: var(--font-body); font-size: var(--text-md); line-height: 1.55; background: var(--color-paper); color: var(--color-ink); overflow-x: clip; -webkit-font-smoothing: antialiased; }
+body.uu h1, body.uu h2, body.uu h3, body.uu h4 { font-family: var(--font-display); font-weight: 400; font-synthesis: none; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+body.uu a { text-underline-offset: 0.16em; }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+img { max-width: 100%; height: auto; }
+
+body.uu section { padding: var(--section-gap-s) 0; }
+body.uu .container { max-width: var(--container); padding-inline: var(--gutter); }
+
+body.uu .page-hero { background: var(--color-ink); text-align: left; padding: var(--space-3xl) 0 var(--space-2xl); }
+body.uu .page-hero .section-body { margin: 0 !important; color: var(--color-paper-3) !important; font-size: var(--text-lead); }
+body.uu .page-hero .gold-rule { margin: var(--space-lg) 0 !important; }
+body.uu .page-hero .section-title { color: var(--color-paper) !important; font-size: var(--text-display-s) !important; max-width: 20ch; }
+body.uu .section-label { font-size: 1.05rem; font-weight: 700; color: var(--burnt); margin-bottom: var(--space-sm); }
+body.uu .section-title { font-weight: 400; line-height: 1.08; font-size: var(--text-section); }
+body.uu .section-title em { font-style: normal; color: var(--burnt); }
+body.uu .section-body { font-size: var(--text-lead); line-height: 1.65; max-width: 62ch; }
+body.uu .gold-rule { width: 48px; height: 3px; background: var(--color-accent); }
+
+body.uu .btn-primary, body.uu .btn-secondary { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); border: 1.5px solid var(--color-accent); font-family: var(--font-body); font-size: var(--text-sm); font-weight: 700; text-decoration: none; cursor: pointer; transform: none; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+body.uu .btn-primary { background: var(--color-accent); color: var(--color-accent-ink); }
+body.uu .btn-primary:hover { background: var(--hero-accent-2); border-color: var(--hero-accent-2); transform: none; }
+body.uu .btn-secondary { background: transparent; color: var(--burnt); border-color: var(--burnt); }
+body.uu .btn-secondary:hover { background: color-mix(in oklab, var(--color-accent) 14%, transparent); color: var(--burnt); }
+body.uu .print-btn { border-radius: var(--radius-pill); font-family: var(--font-body); }
+
+/* Header is in normal flow; sticky bars sit just under it on wide screens */
+body.uu .sub-nav { top: 73px; background: var(--color-paper); border-bottom: 1px solid var(--color-rule); padding: 0; }
+body.uu .sub-nav-inner { max-width: var(--container); padding-inline: var(--gutter); }
+body.uu .sub-nav a { font-size: var(--text-sm); padding: 16px 20px 14px 0; margin-right: var(--space-lg); color: var(--color-ink-2); }
+body.uu .sub-nav a:hover { color: var(--color-ink); border-bottom-color: var(--color-accent); }
+
+body.uu [class*="card"], body.uu .tile { border-radius: 0; }
+body.uu details > summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+
+@media (max-width: 60rem) {
+  body.uu .nav { position: static; }
+  body.uu .sub-nav { top: 0; }
+  html { scroll-padding-top: 70px; }
+  body.uu section { padding: var(--section-gap-s) 0; }
+}
+@media (scripting: none) { .reveal { opacity: 1 !important; transform: none !important; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } .reveal { opacity: 1 !important; transform: none !important; } }
+@media print { .nav, .foot { display: none !important; } }
+
+/* Light cards that sit inside dark sections keep the light-mode accent colours */
+body.uu .flyer-card, body.uu .modal-lyrics, body.uu .song-card-full { --burnt: var(--color-accent-2); --gold: var(--color-accent-2); --burnt-lt: var(--color-accent-2); --gold-lt: var(--color-accent-2); }
+
+/* The Focus Groups intro section is light on the page but the original id rules assumed dark: keep text readable */
+body.uu #support[style*="background:var(--parch)"] .section-title { color: var(--color-ink); }
+body.uu #support[style*="background:var(--parch)"] .section-body { color: var(--color-ink-2); }
+body.uu #support[style*="background:var(--parch)"] .section-label { color: var(--color-accent-2); }
+/* Hero action rows read left-aligned like the headline; buttons lose the old slanted edge */
+body.uu .page-hero [style*="justify-content:center"] { justify-content: flex-start !important; }
+body.uu .btn-primary, body.uu .btn-secondary { clip-path: none; }
+
+/* Small text that was set in a faint tint now meets contrast */
+body.uu .date-year, body.uu .chant-num { color: var(--color-muted); }
+body.uu .leader-contact { color: var(--color-ink-2); }
+
+/* Responsive gutters (uu-base.css carries these on the homepage) */
+@media (max-width: 60rem) { :root { --gutter: 24px; --section-gap-s: 72px; --section-gap: 96px; } body.uu .page-hero { padding: var(--space-2xl) 0 var(--space-xl); } }
+@media (max-width: 40rem) { :root { --gutter: 16px; --section-gap-s: 56px; --section-gap: 72px; --gap-columns: 16px; } }
+
+/* Swipeable rows on phones: the 2026 date cards and the Renewal photo archive */
+@media (max-width: 40rem) {
+  body.uu .dates-grid, body.uu .photo-rail { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; gap: var(--space-sm) !important; margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); padding-bottom: var(--space-sm); scrollbar-width: none; overscroll-behavior-x: contain; }
+  body.uu .dates-grid::-webkit-scrollbar, body.uu .photo-rail::-webkit-scrollbar { display: none; }
+  body.uu .dates-grid .date-card { flex: 0 0 62%; scroll-snap-align: start; }
+  body.uu .photo-rail > a { flex: 0 0 78%; scroll-snap-align: start; }
+}

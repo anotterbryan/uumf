@@ -8,6 +8,8 @@ Three small files make up the whole look. Copy them to a new site and the site i
 | `assets/css/uu-base.css` | Reset, headings, text and layout rules. | Rarely. |
 | `assets/css/uu-system.css` | Components: nav, buttons, hero, next-gathering band, swipe rail, photo grid, list, footer, calendar buttons. | When adding a new kind of section. |
 
+Inner pages (about, gatherings, renewals, handbook, focus groups, connect, history) also load two bridge files: `assets/css/uu-legacy.css` (the original page layouts, recolored through the tokens) and `assets/css/uu-pages.css` (maps the original color names to the new tokens and tunes the page header and cards). A brand-new site does not need either one.
+
 Also reusable: `assets/js/uu-swipe.js` (swipe rail, coverflow, card deck, stacking cards), `assets/js/components.js` (nav, footer, next-date and calendar buttons) and the two partials `uu-nav.html` and `uu-footer.html`.
 
 ## Start a new page

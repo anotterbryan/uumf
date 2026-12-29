@@ -11,19 +11,22 @@
 <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
-<meta name="theme-color" content="#1a0f05">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Handbook — UU Men's Fellowship">
 <meta property="og:description" content="The UUMF Handbook — our chants, songs, poems, traditions, and norms. The living guide to fellowship life.">
 <meta property="og:image" content="https://anotterbryan.github.io/uumf/assets/images/uumf-logo.png">
 <meta property="og:url" content="https://anotterbryan.github.io/uumf/handbook.html">
-<title>Handbook — UU Men's Fellowship</title>
+<title>Handbook — UU Men’s Fellowship</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/uu-tokens.css?v=ui9">
+<link rel="stylesheet" href="assets/css/uu-legacy.css?v=ui9">
+<link rel="stylesheet" href="assets/css/uu-system.css?v=ui9">
+<link rel="stylesheet" href="assets/css/uu-pages.css?v=ui9">
 </head>
-<body>
+<body class="uu">
 
 <div id="nav-placeholder"></div>
 
@@ -33,7 +36,7 @@
     <span class="section-label" style="color:var(--gold);">Our Living Guide</span>
     <h1 class="section-title" style="color:var(--parch); font-size:clamp(2.5rem,6vw,4rem);">The <em style="color:var(--burnt-lt);">Handbook</em></h1>
     <div class="gold-rule" style="margin:24px auto;"></div>
-    <p class="section-body" style="color:rgba(245,236,215,0.7); margin:0 auto;">Chants, songs, poems, traditions, and the norms that hold us. Everything passed down through the oral and written life of the fellowship.</p>
+    <p class="section-body" style="color:color-mix(in oklab, var(--parch) 76%, transparent); margin:0 auto;">Chants, songs, poems, traditions, and the norms that hold us. Everything passed down through the oral and written life of the fellowship.</p>
     <div style="margin-top:32px; display:flex; gap:16px; flex-wrap:wrap; justify-content:center;">
       <a href="handbook.pdf" download class="btn-primary">Download Handbook (PDF)</a>
       <a href="handbook-print.pdf" download class="btn-secondary">Print-Friendly Edition (less ink) →</a>
@@ -191,11 +194,11 @@
       <span class="section-label" style="color:var(--gold);">Poems &amp; Readings</span>
       <h2 class="section-title" style="color:var(--parch);">Words That <em style="color:var(--burnt-lt);">Hold Us</em></h2>
       <div class="gold-rule"></div>
-      <p class="section-body" style="color:rgba(245,236,215,0.7);">Poems and readings used at gatherings, renewals, and monthly meetings.</p>
+      <p class="section-body" style="color:color-mix(in oklab, var(--parch) 76%, transparent);">Poems and readings used at gatherings, renewals, and monthly meetings.</p>
     </div>
     <div id="poemsGrid" style="margin-top:48px;"></div>
     <div class="reveal" style="margin-top:24px;">
-      <p style="color:rgba(245,236,215,0.4); font-style:italic; font-size:0.9rem;">Members — add poems and readings that have moved you. Include title, author, and when it was used.</p>
+      <p style="color:color-mix(in oklab, var(--parch) 76%, transparent); font-style:normal; font-size:0.9rem;">Members — add poems and readings that have moved you. Include title, author, and when it was used.</p>
     </div>
   </div>
 </section>
@@ -216,7 +219,7 @@
 <script src="assets/js/songs-data.js"></script>
 <script src="assets/js/poems-data.js"></script>
 <script src="assets/js/chants-data.js"></script>
-<script src="assets/js/components.js"></script>
+<script src="assets/js/components.js?v=ui9"></script>
 <script>
   // Render song cards
   const songsGrid = document.getElementById('songsGrid');
@@ -231,7 +234,7 @@
       }
       return `<p>${lines.join('<br>')}</p>`;
     }).join('');
-    const noteHtml = s.note ? `<p style="font-style:italic;color:var(--ink-lt);font-size:0.9rem;">${s.note}</p>` : '';
+    const noteHtml = s.note ? `<p style="font-style:normal;color:var(--ink-lt);font-size:0.9rem;">${s.note}</p>` : '';
     card.innerHTML = `
       <div class="song-card-header" onclick="toggleSong(this)">
         <div>
@@ -292,8 +295,8 @@
   subhead.className = 'reveal';
   subhead.style.cssText = 'margin-bottom:24px;';
   subhead.innerHTML = `
-    <p style="color:var(--gold);font-size:0.8rem;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:4px;">Transcending Mystery and Wonder</p>
-    <p style="color:rgba(245,236,215,0.5);font-style:italic;font-size:0.95rem;margin-bottom:0;">The Celebration of Life</p>
+    <p style="color:var(--gold);font-size:0.8rem;letter-spacing:0;text-transform:none;margin-bottom:4px;">Transcending Mystery and Wonder</p>
+    <p style="color:color-mix(in oklab, var(--parch) 76%, transparent);font-style:normal;font-size:0.95rem;margin-bottom:0;">The Celebration of Life</p>
   `;
   poems.filter(p => p.active !== false).forEach((p, i) => {
     if (i === 1) poemsGrid.appendChild(subhead);
@@ -302,16 +305,16 @@
     wrap.style.marginTop = '24px';
     const authorLine = [p.author, p.context].filter(Boolean).join(' · ');
     wrap.innerHTML = `
-      <div class="song-card" style="border-left-color:var(--gold);background:rgba(245,236,215,0.05);border:1px solid rgba(196,149,42,0.2);">
+      <div class="song-card" style="border-left-color:var(--gold);background:color-mix(in oklab, var(--parch) 5%, transparent);border:1px solid color-mix(in oklab, var(--gold) 20%, transparent);">
         <div class="song-title" style="color:var(--parch);">${p.title}</div>
         <div class="song-author" style="color:var(--gold);">${authorLine}</div>
-        <div class="song-lyrics" style="color:rgba(245,236,215,0.75);">${p.text}</div>
+        <div class="song-lyrics" style="color:color-mix(in oklab, var(--parch) 76%, transparent);">${p.text}</div>
       </div>
     `;
     poemsGrid.appendChild(wrap);
   });
 
-  loadPartials();
+  loadPartials('assets/partials/uu-nav.html?v=ui9', 'assets/partials/uu-footer.html?v=ui9');
 </script>
 </body>
 </html>
