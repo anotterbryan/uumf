@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UUMF Almanac, a homepage option</title>
+<meta name="description" content="Option 3 for the UU Men’s Fellowship site: warm cream paper and a deck of cards to swipe through.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Archivo:wght@400;500&family=Archivo+Narrow:wght@600&display=swap" rel="stylesheet">
+<style>
+/* Hallmark · shape: Almanac, one fourth Monday told as a deck of cards · genre: editorial · theme: Solstice (deal manual, UUMF redesign options) · job: attend, the action in the hero and beside the date · draw: manual-uumf-3
+ * hero: Stage, head left, a swipeable deck right · nav: wordmark left, links right · footer: a mast with the address over the links · imagery: the fellowship's own photographs · signature: a deck of cards you throw aside to see an evening with the fellowship · solstice: long-light
+ * axes: light/high-contrast-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, the deck is type-only so the photographs wait until the strip below, kept because the flyer and photos need their own full width */
+@import url("./tokens.css");
+@import url("./base.css");
+
+.nav { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: var(--color-paper); border-bottom: var(--rule-bar) solid var(--color-ink); }
+.nav .container { display: flex; align-items: center; justify-content: space-between; min-height: 72px; gap: var(--space-lg); }
+.brand { display: flex; align-items: center; gap: var(--space-sm); text-decoration: none; font-family: var(--font-display); font-size: var(--text-lg); white-space: nowrap; }
+.brand img { width: 40px; height: 40px; border-radius: 50%; }
+.nav ul { display: flex; gap: var(--space-lg); list-style: none; margin: 0; padding: 0; overflow-x: auto; scrollbar-width: none; }
+.nav a:not(.brand) { text-decoration: none; color: var(--color-ink-2); font-family: var(--font-outlier); font-weight: 600; font-size: var(--text-md); white-space: nowrap; padding: var(--space-xs) 0; transition: color var(--dur-short) var(--ease-out); }
+.nav a:not(.brand):hover { color: var(--color-accent); text-decoration: underline; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); font-family: var(--font-outlier); font-weight: 600; font-size: var(--text-md); text-decoration: none; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.btn--primary { background: var(--color-accent); color: var(--color-accent-ink); }
+.btn--primary:hover { background: var(--color-ink); }
+.btn--plain { background: transparent; color: var(--color-ink); border-radius: 0; padding: 0 var(--space-xs); border-bottom: 2px solid var(--color-ink); min-height: 44px; }
+.btn--plain:hover { color: var(--color-accent); border-color: var(--color-accent); }
+.btn[disabled] { opacity: .4; cursor: not-allowed; }
+
+.hero { padding-block: var(--space-2xl) var(--space-3xl); }
+.hero .container { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-2xl); align-items: center; }
+.hero .lead { margin-top: var(--space-lg); color: var(--color-ink-2); }
+.hero .acts { display: flex; gap: var(--space-lg); flex-wrap: wrap; align-items: center; margin-top: var(--space-xl); }
+
+.dk { position: relative; max-width: 460px; margin-inline: auto; width: 100%; }
+.dk-pile { position: relative; aspect-ratio: 1 / 1.02; touch-action: pan-y; }
+.dk-card { position: absolute; inset: 0 24px 24px 0; background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); box-shadow: inset 0 0 0 6px var(--color-paper-2), inset 0 0 0 7px var(--color-gold), var(--shadow-card); padding: var(--space-xl) var(--space-lg); display: flex; flex-direction: column; justify-content: space-between; cursor: grab; user-select: none; touch-action: pan-y; will-change: transform; }
+.dk-card:active { cursor: grabbing; }
+.dk-card .when { font-family: var(--font-outlier); font-weight: 600; font-size: var(--text-md); color: var(--color-accent); }
+.dk-card b { display: block; font-family: var(--font-display); font-weight: 400; font-size: var(--text-display-s); line-height: 1; margin-top: var(--space-sm); }
+.dk-card p { color: var(--color-ink-2); font-size: var(--text-lg); line-height: 1.4; }
+.dk-bar { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); margin-top: var(--space-xl); }
+.dk-bar span { font-family: var(--font-outlier); font-weight: 600; color: var(--color-muted); }
+.dk-bar .pair { display: flex; gap: var(--space-xs); }
+
+.next { background: var(--color-ink); color: var(--color-paper); }
+.next .container { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl); align-items: center; padding-block: var(--space-xl); }
+.next .figure { font-variant-numeric: tabular-nums; font-family: var(--font-display); font-size: var(--text-display-s); line-height: 1; }
+.next p { margin-top: var(--space-xs); color: var(--color-paper-3); }
+.next .acts { display: flex; justify-content: flex-end; }
+.next .btn--primary:hover { background: var(--color-paper); color: var(--color-ink); }
+
+.band { padding-block: var(--section-gap-s); }
+.band h2 { font-weight: 400; }
+.rule { border-top: var(--rule-bar) solid var(--color-ink); }
+.strip { margin-top: var(--space-xl); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-xl) var(--gap-columns); }
+.strip figure { margin: 0; }
+.strip .frame { padding: var(--space-xs); background: var(--color-paper-2); border: var(--rule-bar) solid var(--color-ink); box-shadow: var(--shadow-card); }
+.strip img { width: 100%; aspect-ratio: 4/3; object-fit: cover; filter: sepia(.18) saturate(.95); }
+.strip figcaption { margin-top: var(--space-md); font-family: var(--font-outlier); font-weight: 600; color: var(--color-muted); }
+.strip figcaption b { display: block; font-family: var(--font-display); font-weight: 400; font-size: var(--text-xl); color: var(--color-ink); line-height: 1.15; }
+
+.toc { margin-top: var(--space-xl); list-style: none; padding: 0; border-top: var(--rule-bar) solid var(--color-ink); }
+.toc a { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-xl); align-items: baseline; padding-block: var(--space-lg); border-bottom: var(--rule-hair) solid var(--color-rule); text-decoration: none; transition: background-color var(--dur-short) var(--ease-out); }
+.toc a:hover { background: var(--color-paper-2); }
+.toc b { font-family: var(--font-display); font-weight: 400; font-size: var(--text-2xl); line-height: 1.1; }
+.toc span { color: var(--color-ink-2); }
+.toc a:hover b { color: var(--color-accent); }
+
+.foot { background: var(--color-paper-3); border-top: var(--rule-bar) solid var(--color-ink); padding-block: var(--space-2xl); }
+.foot .container { display: flex; justify-content: space-between; gap: var(--space-xl); flex-wrap: wrap; }
+.foot b { font-family: var(--font-display); font-weight: 400; font-size: var(--text-xl); }
+.foot p { color: var(--color-ink-2); font-size: var(--text-sm); margin-top: var(--space-xs); }
+.foot ul { list-style: none; margin: 0; padding: 0; display: flex; gap: var(--space-md) var(--space-lg); flex-wrap: wrap; max-width: 520px; }
+.foot a { font-size: var(--text-sm); color: var(--color-ink-2); }
+
+@media (max-width: 60rem) {
+  .hero .container, .next .container, .toc a { grid-template-columns: minmax(0, 1fr); }
+  .strip { grid-template-columns: minmax(0, 1fr); }
+  .next .acts { justify-content: flex-start; }
+}
+@media (max-width: 60rem) {
+  .nav .container { flex-wrap: wrap; row-gap: 0; padding-block: var(--space-xs); min-height: 0; }
+  .nav nav { flex: 1 1 100%; min-width: 0; }
+  .nav ul { gap: var(--space-md); }
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="../index.html"><img src="../../assets/images/uumf-logo.png" alt="" width="40" height="40"><span>UU Men’s Fellowship</span></a>
+    <nav aria-label="Main"><ul>
+      <li><a href="../../about.html">About</a></li><li><a href="../../gatherings.html">Gatherings</a></li><li><a href="../../renewals.html">Renewals</a></li><li><a href="../../handbook.html">Handbook</a></li><li><a href="../../focus-groups.html">Focus groups</a></li><li><a href="../../connecting.html">Connect</a></li><li><a href="../../history.html">History</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="container">
+    <div>
+      <h1>Men, deepening who we are</h1>
+      <p class="lead">Fourth Mondays in San Diego. Swipe to see an evening with us.</p>
+      <div class="acts">
+        <a class="btn btn--primary" href="../../connecting.html">Join a gathering</a>
+        <a class="btn btn--plain" href="../../about.html">Who we are</a>
+      </div>
+    </div>
+    <div class="dk" data-deck role="group" aria-roledescription="deck of cards" aria-label="An evening with the fellowship. Left and right arrows change the card.">
+      <div class="dk-pile" tabindex="-1">
+        <article class="dk-card"><div><span class="when">Fourth Mondays</span><b>Potluck dinner</b></div><p>Six o’clock in the Common Room, Hillcrest Campus. Bring something to share.</p></article>
+        <article class="dk-card"><div><span class="when">After we eat</span><b>Check-in circle</b></div><p>Each man gets a turn to say how he is, and to be heard.</p></article>
+        <article class="dk-card"><div><span class="when">Seven to nine</span><b>Discussion</b></div><p>An evening of conversation, open to all men.</p></article>
+        <article class="dk-card"><div><span class="when">What we hold</span><b>Compassion</b></div><p>For ourselves and those around us, without condition or reserve.</p></article>
+        <article class="dk-card"><div><span class="when">What we hold</span><b>Integrity</b></div><p>Showing up honestly in all our relationships, especially the hard ones.</p></article>
+        <article class="dk-card"><div><span class="when">What we hold</span><b>Responsibility</b></div><p>To our families, our communities, and the wider world we share.</p></article>
+        <article class="dk-card"><div><span class="when">What we hold</span><b>Balance</b></div><p>Nurturing our whole selves: mind, body, and spirit.</p></article>
+      </div>
+      <div class="dk-bar"><span data-count aria-live="polite">1 of 7</span><div class="pair"><button class="btn btn--plain" data-prev>Back</button><button class="btn btn--primary" data-next>Next card</button></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="next" aria-label="Next gathering">
+  <div class="container">
+    <div><div class="figure" data-next-date>Fourth Monday</div><p>Potluck at 6pm, discussion 7 to 9pm, Common Room, Hillcrest Campus.</p></div>
+    <div class="acts"><a class="btn btn--primary" href="../../gatherings.html">Full calendar</a></div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="container">
+    <h2>Recent and upcoming</h2>
+    <div class="strip">
+      <figure><a href="../../gatherings.html" class="frame" style="display:block"><img src="../../assets/images/yule-log-flyer-2026.jpg" alt="Flyer for the Yule Log Celebration" width="900" height="1164" style="object-position:top"></a><figcaption><b>Yule Log Celebration</b>December 28, evening in the Common Room</figcaption></figure>
+      <figure><a href="../../renewals.html" class="frame" style="display:block"><img src="../spring-renewal-crop.jpg" alt="Spring Renewal 2026 group photograph" width="1146" height="568"></a><figcaption><b>Spring Renewal</b>Strength for the Journey, April 17 to 19</figcaption></figure>
+      <figure><div class="frame"><img src="../../assets/archive/photos/fall2025-kinship-group.jpg" alt="Fall 2025 Renewal, a Kinship Group" width="1280" height="960"></div><figcaption><b>A Kinship Group</b>Fall 2025 Renewal</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--color-paper-2); border-top: var(--rule-bar) solid var(--color-ink)">
+  <div class="container">
+    <h2>Contents</h2>
+    <ul class="toc">
+      <li><a href="../../gatherings.html"><b>Monthly meetings</b><span>Potluck, check-in circle and discussion, every fourth Monday.</span></a></li>
+      <li><a href="../../renewals.html"><b>Renewal weekends</b><span>Three-day mountain retreats each fall and spring.</span></a></li>
+      <li><a href="../../focus-groups.html"><b>Focus groups</b><span>Small groups of 5 to 8 men meeting regularly.</span></a></li>
+      <li><a href="../../handbook.html"><b>The handbook</b><span>All 15 chants, 7 songs, poems and the agreements that hold our circle.</span></a></li>
+      <li><a href="../../connecting.html"><b>Connect and join</b><span>How to join, the FAQ, and how to reach Steering Committee members.</span></a></li>
+      <li><a href="../../history.html"><b>Our history</b><span>How this fellowship began and what has sustained it.</span></a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="container">
+    <div><b>UU Men’s Fellowship</b><p>First Unitarian Universalist Church of San Diego<br>Hillcrest Campus, Common Room</p></div>
+    <ul><li><a href="../../about.html">About</a></li><li><a href="../../gatherings.html">Gatherings</a></li><li><a href="../../renewals.html">Renewals</a></li><li><a href="../../handbook.html">Handbook</a></li><li><a href="../../connecting.html">Connect</a></li><li><a href="https://www.firstuusandiego.org">First UU San Diego</a></li></ul>
+  </div>
+</footer>
+<script src="../swipe.js"></script>
+</body>
+</html>
